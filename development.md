@@ -13,6 +13,6 @@ Port to Lion (Mountain)?
 * We should skip Lion (10.7) and go straight to Mountain Lion (v10.8). 
 * This should be broken down into finer granularity/detail and github issues opened
 
-Choose toolkit (C++)
+Choose graphics toolkit (C++)
 ====================
-* Candidates: QT, GTK, JUCE, emd; others? 
+* Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; others? 
