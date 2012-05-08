@@ -8,7 +8,10 @@ I own and use regularly:
 I also have fair access to OS 10.5 and 10.6 MacBooks and to an Intel Mac mini (owned by family members). I have a USB/MIDI interface (that I've never used) and an Epson inkjet color printer.
 
 Geoff Chirgwin:
-* MacBook ??
+* MacBook Pro 2.8 GHz Intel Core i7 running MacOS 10.6.8 and XCode v. 4.2 (and XCode v. 3.2.2)
+* MacBook Pro running MacOS 10.7 and XCode v. 4.3.2 (could also use to test 10.8 beta and XCode v. 4.4 if necessary)
+* Input peripherals: USB MIDI interface (generic) with a MIDI keyboard (Yamaha), Korg nanoKey (USB interface)
+* Input/output peripherals: Brother MFC-J6910DW large format duplex scanner/printer (WiFi interface)
 
 David Gottlieb:
 * xcode 2.5 on a Macbook Pro running Leopard; ?? running Snow Leopard
