@@ -1,14 +1,18 @@
 Development
 -----------
 
-Decide initial target environment(s)		
+Target environment(s)		
 ====================================
 * Required: MacOS Snow Leopard, Lion, and Mountain Lion (10.6 - 10.8), Intel only (32 or 64 bit)
 * Desirable: iPad, iOS ?? (Yes, we should leave the door open for ARM/iOS -chirgwin)
 
-Port to Lion (Mountain)?
+Port to Lion (Mountain)
 ========================
 * We should skip Lion (10.7) and go straight to Mountain Lion (v10.8) (with backwards down to 10.6) 
+
+Font
+====
+* Briard is the only officially and fully supported notation font.
 
 Choose graphics toolkit (C++)
 ============================
