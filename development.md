@@ -3,16 +3,17 @@ Development
 
 Decide initial target environment(s)		
 ====================================
-* Required: Mac, Intel, Snow Leopard & Lion	
-* Desirable: Mac, Intel or G5, Leopard	(PPC support is not worthwhile -chirgwin)
+* Required: MacOS Snow Leopard, Lion, and Mountain Lion (10.6 - 10.8), Intel only (32 or 64 bit)
 * Desirable: iPad, iOS ?? (Yes, we should leave the door open for ARM/iOS -chirgwin)
-
 
 Port to Lion (Mountain)?
 ========================
-* We should skip Lion (10.7) and go straight to Mountain Lion (v10.8). 
-* This should be broken down into finer granularity/detail and github issues opened
+* We should skip Lion (10.7) and go straight to Mountain Lion (v10.8) (with backwards down to 10.6) 
 
 Choose graphics toolkit (C++)
-====================
+============================
 * Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; others? 
+
+TODO:
+=====
+* This should be broken down into finer granularity/detail and github issues opened
