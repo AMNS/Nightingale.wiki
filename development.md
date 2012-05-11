@@ -19,7 +19,7 @@ Choose graphics toolkit (C++)
 ============================
 * Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; others? 
 
-TO DO:
+TO DO
 =====
 * This should be broken down into finer granularity/detail and github issues opened
 * Move away from MacOS 10.4 SDK / Carbon / Rosetta.
