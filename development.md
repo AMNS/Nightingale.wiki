@@ -21,3 +21,5 @@ Choose graphics toolkit (C++)
 TODO:
 =====
 * This should be broken down into finer granularity/detail and github issues opened
+* Eliminate deprecation warnings.
+
