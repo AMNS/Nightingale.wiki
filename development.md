@@ -10,13 +10,17 @@ OS Version Port: Lion vs. Mountain Lion
 =======================================
 * Skip Lion (10.7) and go straight to Mountain Lion (v10.8) (with backwards down to 10.6) 
 
-Font
-====
+Music Fonts
+===========
 * Briard is the only officially and fully supported notation font. Rationale: intellectual property issues with Sonata; BlueNotz is less appropriate for most users we care about (e.g., us :-) )
 * Support for other notation fonts -- at least Sonata and BlueNotz -- is desirable
 
-Choose graphics toolkit (C++)
-============================
+Development Environment
+=======================
+* Xcode. Initially, 4.2 is preferred; 3.2 should be okay too, though projects probably aren't backwards compatible (are they?)
+
+Graphics toolkit (C++)
+======================
 * Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; others? 
 
 TO DO
