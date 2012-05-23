@@ -4,7 +4,8 @@
 * ETF (Finale Enigma Transportable File) import 
 * Eve (security dongle)
 
-* Notescan (pending approval)
+**pending approval** 
+* Notescan 
 
 ### Remove for now / punt
 * Nightingale search 
