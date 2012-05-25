@@ -21,11 +21,13 @@ Development Environment
 
 Graphics toolkit (C++)
 ======================
-* Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; others? 
+* Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; straight Quartz 2D; others? 
 
 TO DO
 =====
 * This should be broken down into finer granularity/detail and github issues opened
-* Move away from MacOS 10.4 SDK / Carbon / Rosetta.
+* Move away from MacOS 10.4 SDK / Carbon / Rosetta towards MacOS 10.8 / Cocoa 
 * Eliminate deprecation warnings.
+* Automated testing framework.
+* eliminate Resource (rsrc) files in favor of property list (PList, or other plain text file) and bitmap image files.
 
