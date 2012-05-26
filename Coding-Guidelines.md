@@ -1,15 +1,15 @@
 I. Nightingale Coding Conventions
 =================================
-Nightingale Technical Note #2. Don Byrd, AMNS
-	Original version: revised 26 December 1996
-	Open-source-project version *DRAFT*: 23 May 2012
+Original version: Nightingale Technical Note #2, by Don Byrd, revised 26 December 1996
+
+Open-source-project version *IN PROGRESS*: 25 May 2012
 	
-II. In General
+In General
 --------------
 * Naturally, the “purest” examples of our coding conventions are in the files written entirely (or almost entirely) by me, especially DebugXXX.c, MIDIXXX.c, and RTRhythmDur.c. The least pure by far are in Doug McKenna’s code. (These are pure examples of coding conventions alright, but they’re his, not mine or AMNS’.)
-* I _strongly_ recommend Steve Maguire’s Writing Solid Code (Microsoft Press, 1993). It not only contains a tremendous amount of excellent advice on every aspect of “writing solid code”, including coding style, but it’s exceptionally readable and to-the-point: he doesn’t waste your time. One observation he makes that justifies a lot of the following guidelines is that it's very likely that at some point someone who knows less about the program than you do will need to understand your code; it's also quite possible that they won't be an outstanding programmer. As Maguire puts it, "Write code for the 'average' programmer."
+* I strongly recommend Steve Maguire’s Writing Solid Code (Microsoft Press, 1993). It not only contains a tremendous amount of excellent advice on every aspect of “writing solid code”, including coding style, but it’s exceptionally readable and to-the-point: he doesn’t waste your time. One observation he makes that justifies a lot of the following guidelines is that it's very likely that at some point someone who knows less about the program than you do will need to understand your code; it's also quite possible that they won't be an outstanding programmer. As Maguire puts it, "Write code for the 'average' programmer."
 
-III. Naming and spelling conventions
+Naming and spelling conventions
 --------------
 * Names in General
 
@@ -20,34 +20,36 @@ III. Naming and spelling conventions
   * Use "offset", not "ofst" or "off": "ofst" and "off" are unclear, and they save only two or three characters anyway.
   * Use "count" instead of "cnt".
   * Use "sequence" instead of "seq". But this could go the other way: "seq" saves five characters, and it could be clear, depending on context.
-* Names that refer to how many of something there are of something should include the word "Count": e.g., CountBeamable, not BeamableNumber. "Count" is much clearer than "Number"; it's also the convention the Mac toolbox routines follow. Similarly, functions that deliver an indexed value should have standardized names. In Mac toolbox routines, this would be (for a CountFoo function) GetIndFoo. However, this is confusing to read: a better solution is GetNthFoo and GetNthFooQuick. The former would do bounds checking on its index and other arguments; the latter wouldn't, under the assumption it's being called in a situation where the argument has previously been determined to be legal.
+* Names that refer to how many of something there are of something should include the word "Count": e.g., CountBeamable, not BeamableNumber. "Count" is much clearer than "Number"; it's also the convention the Mac toolbox routines follow. Similarly, functions that deliver an indexed value should have standardized names. In Mac toolbox routines, this would be (for a CountFoo function) GetIndFoo. However, this is confusing to read: a better solution is GetNthFoo.
+(You might also have GetNthFooQuick. The former would do bounds checking on its index and other arguments; the latter wouldn't, under the assumption it's being called in a situation where the argument has previously been determined to be legal. Presumably GetNthFoo would just check the arguments, then call GetNthFooQuick.)
 * CONSTANT_NAMES
-	1. Constants should be in all capitals, e.g., MAXBLOCKS. Feel free to use embedded underlines for clarity.  For resources, follow the name with the resource type, e.g., MAXNOTES_ALRT; if the resource type uses characters that aren't legal in names, come as close as you can, e.g., end with _STRS for type “STR#”. Otherwise, wherever appropriate, precede the name with a standard class abbreviation, for example VM_ and EM_ for View Menu and Edit Menu constants.
-		a. NAME_DLOG signifies a dialog ID
-		b. NAME_ALRT signifies an alert ID
+	* Constants should be in all capitals, e.g., MAXBLOCKS. Feel free to use embedded underlines for clarity.  For resources, follow the name with the resource type, e.g., MAXNOTES_ALRT; if the resource type uses characters that aren't legal in names, come as close as you can, e.g., end with _STRS for type “STR#”. Otherwise, wherever appropriate, precede the name with a standard class abbreviation, for example VM_ and EM_ for View Menu and Edit Menu constants.
+
+		* NAME_DLOG signifies a dialog ID
+		* NAME_ALRT signifies an alert ID
 		c. XM_NAME signifies an item in a menu that starts with the letter X
 		d. I_NAME signifies a DITL item ID
 * variableNames
 	1. Follow the Mac "camelCase" standard. All variable names begin with a lowercase letter.  If it's made up of several words (like ‘note’ and ‘count’), capitalize the first letter of each word other than the first (as in ‘noteCount’ or ‘doneFlag’).
 	2. Avoid underlines: the camelCase convention achieves the same thing in fewer characters.
 	3. We use partial “Hungarian notation”: if something is a pointer, the name should indicate it by starting with the letter ‘p’  (i.e., pNode). If it’s a link, it should end with ‘L’ (and should NOT start with ‘p’, except for the conventional ‘pL’!). Do not call a Point ‘p’, call it ‘pt’!
-D. FunctionNames
+* FunctionNames
 	1. Follow the Mac "camelCase" standard of starting each word of the name (including the first) with a capital letter. (Dave Winzler says historically, this is partially due to Apple’s early infatuation with Pascal, and partially due to the Smalltalk background of some people on the Lisa and Mac teams.)
 	2. Names built from noun and verb words should be of the form VerbNoun (e.g., FixNodes and PlayNotes rather than NodeFix or NotePlay).  This emphasizes the verb, implying that the function DOES something as opposed to being something.
 	3. Avoid underlines: the CamelCase convention achieves the same thing in fewer characters.
 	4. Historical note: For the sake of early versions of the ancient MacsBug debugger, we used to try to make function names unique in the first eight characters; this no longer matters, but it probably explains some peculiar function names.
-	5. Predicates should have names that suggest they’re predicates, e.g., IsAfter or ShouldDrawBarline. The names should also suggest in which case the predicate returns TRUE, e.g., GoodValue instead of CheckValue -- or even better, in view of the previous rule, IsGoodValue.-
-E. File Names
-	1. Historical note: We used to name files bearing in mind a possible port to (ugh) Windows 3.1: if names are longer than eight characters, they were at least be unique in the first eight characters. Clearly this is no longer relevant.
+	5. Predicates should have names that suggest they’re predicates, e.g., IsAfter or ShouldDrawBarline. The names should also suggest in which case the predicate returns TRUE, e.g., GoodValue instead of CheckValue -- or even better, in view of the previous rule, IsGoodValue.
+* File Names
+	1. Historical note: We used to name files bearing in mind a possible port to (ugh) Windows 3.1: if names are longer than eight characters, they were at least unique in the first eight characters. Clearly no longer relevant.
 
-IV. Use of whitespace
+Use of whitespace
 --------------
-	A. It should be easy to see sections of a file, especially where functions begin, at a glance. Doug’s solution -- indent absolutely everything but the initial comments and function header -- wastes the left end of the screen (especially with tabs 4 spaces apart; I prefer 3, as mentioned below). My solution:
-		1. Two blank lines between function definitions and separating major sections of files, e.g., between prototypes and the first function.
-		2. Put something in front of every function that clearly separates it from the one above, e.g., “/* --------------------- FuncName -- */”. Exception: short and closely-related functions.
-	B. Within functions, one blank line between declarations and executable code.
-	C. One blank on each side of assignment operators (  =   -=    +=   and so on).
-	D. No blanks around other relational and equality operators (==   >=   etc.) except where really needed for readability, e.g., because one side or the other is exceptionally complicated.
+* It should be easy to see sections of a file, especially where functions begin, at a glance. Doug’s solution -- indent absolutely everything but the initial comments and function header -- wastes the left end of the screen. Our standard is:
+	1. Two blank lines between function definitions and separating major sections of files, e.g., between prototypes and the first function.
+	2. Put something in front of every function that clearly separates it from the one above, e.g., “/* --------------------- FuncName -- */”. Exception: a series of short and closely-related functions.
+* Within functions, one blank line between declarations and executable code.
+* One blank on each side of assignment operators (  =   -=    +=   and so on).
+* No blanks around other relational and equality operators (==   >=   etc.) except where really needed for readability, e.g., because one side or the other is exceptionally complicated.
 
 V. Tabs, fonts, indenting, etc.
 --------------
