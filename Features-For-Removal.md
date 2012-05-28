@@ -5,6 +5,7 @@
 * Eve (security dongle) : [issue #2](https://github.com/AMNS/Nightingale/issues/2)
 * Notescan : [issue #10](https://github.com/AMNS/Nightingale/issues/10)
 * old MIDI drivers (FreeMIDI, OMS, Apple MIDI Manager, and Nightingale Built In) [issue #12](https://github.com/AMNS/Nightingale/issues/12)
+* remove viewer/restricted variants and reconcile
 
 **pending approval** 
 *
