@@ -2,7 +2,7 @@ I. Nightingale Coding Conventions
 =================================
 Original version: Nightingale Technical Note #2, by Don Byrd, revised 26 December 1996
 
-Open-source-project version *IN PROGRESS*: 25 May 2012
+Open-source-project version *IN PROGRESS*: 28 May 2012
 	
 In General
 --------------
@@ -34,13 +34,10 @@ Naming and spelling conventions
 	2. Avoid underlines: the camelCase convention achieves the same thing in fewer characters.
 	3. We use partial “Hungarian notation”: if something is a pointer, the name should indicate it by starting with the letter ‘p’  (i.e., pNode). If it’s a link, it should end with ‘L’ (and should NOT start with ‘p’, except for the conventional ‘pL’!). Do not call a Point ‘p’, call it ‘pt’!
 * FunctionNames
-	1. Follow the Mac "camelCase" standard of starting each word of the name (including the first) with a capital letter. (Dave Winzler says historically, this is partially due to Apple’s early infatuation with Pascal, and partially due to the Smalltalk background of some people on the Lisa and Mac teams.)
+	1. Follow the Mac "CamelCase" standard of starting each word of the name (including the first) with a capital letter.
 	2. Names built from noun and verb words should be of the form VerbNoun (e.g., FixNodes and PlayNotes rather than NodeFix or NotePlay).  This emphasizes the verb, implying that the function DOES something as opposed to being something.
 	3. Avoid underlines: the CamelCase convention achieves the same thing in fewer characters.
-	4. Historical note: For the sake of early versions of the ancient MacsBug debugger, we used to try to make function names unique in the first eight characters; this no longer matters, but it probably explains some peculiar function names.
-	5. Predicates should have names that suggest they’re predicates, e.g., IsAfter or ShouldDrawBarline. The names should also suggest in which case the predicate returns TRUE, e.g., GoodValue instead of CheckValue -- or even better, in view of the previous rule, IsGoodValue.
-* File Names
-	1. Historical note: We used to name files bearing in mind a possible port to (ugh) Windows 3.1: if names are longer than eight characters, they were at least unique in the first eight characters. Clearly no longer relevant.
+	4. Predicates should have names that suggest they’re predicates, e.g., IsAfter or ShouldDrawBarline. The names should also suggest in which case the predicate returns TRUE, e.g., GoodValue instead of CheckValue -- or even better, in view of the previous rule, IsGoodValue.
 
 Use of whitespace
 --------------
@@ -51,42 +48,42 @@ Use of whitespace
 * One blank on each side of assignment operators (  =   -=    +=   and so on).
 * No blanks around other relational and equality operators (==   >=   etc.) except where really needed for readability, e.g., because one side or the other is exceptionally complicated.
 
-V. Tabs, fonts, indenting, etc.
+Tabs, fonts, indenting, etc.
 --------------
-	A. Set tabs 3 columns apart, not the usual 4! This saves screen width with no loss of readability at all.
-	B. “{” does NOT go on a separate line.
-	C. “}” always goes on a separate line. Indent it the same as the statement whose range it terminates, i.e., one tab to the left of lines within it.
-	D. Statements within a block go on separate lines unless they’re very short and closely related.
-	E. Use a small but readable monospaced font, preferably one in which, e.g., digit 1 and lower-case-ell are different: on the Mac, Courier 10 or Monaco 9 or something similar. Doug McKenna recommends the free Avignon 9 programmer's font.
-	F. Lines should not be too long. It's hard to say what "too long" is, but, in general, keep lines down to about 90 characters: that fits comfortably in a 640-pixel-wide window in standard fonts. Cases where such long lines are acceptable are things like very long string constants and comments at the right of a line of code -- but in the latter case, SOME of the comment must be visible in a "normal" width, else a reader may not realize there’s a comment there at all.
-	G. Always indents comments the same as the code they apply to.
-	H. Never indent preprocessor directives except where complex nestings would otherwise make it very difficult to follow them.
+* Set tabs 3 columns apart, not the usual 4! This saves screen width with little or no loss of readability.
+* “{” does NOT go on a separate line.
+* “}” always goes on a separate line. Indent it the same as the statement whose range it terminates, i.e., one tab to the left of lines within it.
+* Statements within a block go on separate lines unless they’re very short and closely related.
+* Use a small but readable monospaced font, and one in which digit 1 and lower-case-ell are different; likewise digit 0 and letter oh.
+* Lines should not be too long. It's hard to say what "too long" is, but, in general, keep lines down to about 90 characters: that fits comfortably in a 640-pixel-wide window in standard fonts. Cases where longer lines are acceptable are things like very long string constants and comments at the right of a line of code -- but in the latter case, SOME of the comment must be visible in a "normal" width, else a reader may not realize there’s a comment there at all.
+* Always indents comments the same as the code they apply to.
+* Never indent preprocessor directives except where complex nestings would otherwise make it very difficult to follow them.
 
-VI. Functions and Prototypes
+Functions and Prototypes
 --------------
-	A. Always run with Required Prototypes ON. In fact, Maguire makes a convincing case for setting all compiler checking to the highest possible level, and keeping compiles completely free of warnings if at all possible.
-	B. Functions used only within a file should always be declared “static”, with prototypes either at the beginning of the file or at the beginning of the section of the file they pertain to.
-	C. Functions in file “Barf.c” that must be callable from other files should have their prototypes in file “Barf.h” unless there are only a few such in Barf.c; in that case put them in NightingaleTemplates.h.
+* Always run with Required Prototypes ON. In fact, Maguire makes a convincing case for setting all compiler checking to the highest possible level, and keeping compiles completely free of warnings if at all possible.
+* Functions used only within a file should always be declared “static”, with prototypes either at the beginning of the file or at the beginning of the section of the file they pertain to.
+* Functions in file “Barf.c” that must be callable from other files should have their prototypes in file “Barf.h” unless there are only a few such in Barf.c; in that case put them in NightingaleTemplates.h.
 
-VII. Comments
+Comments
 --------------
-	A. Comments describing conceptually what difficult blocks of code do, as opposed to comments describing on a low level what individual lines of code do, are extremely important. Take as much space as you need for such comments. If you feel they interrupt the flow of the code too much, put them at the top of the function and refer to them with a short comment where they apply. And don't forget that entire functions very often qualify as "difficult blocks of code"!
-	B. Comments trailing code on the same line should be tabbed well to the right of the code, but of course try to keep a fair amount of the comment in the window.
-	C. Comments pointing out things that will need attention later should begin with something distinctive. I used to begin them with “??”; these days, this could conflict with the ANSI/ISO C trigraph syntax, but in practice, that’d hardly ever be a problem. Another idea is to use C++ syntax (start each line with “//”): then you can be sure to find these comments by turning off C++ compatability! Finally, comments of this type that REALLY shouldn’t be forgotten should be in all caps.
-	D. Comments in a function should not assume that the writer _knows_ how the function is being used (how can you know what someone who adds a call to your function five years from now is going to use it?); but they can certainly say how the function _should_ be used. For example, at the top of the function, don’t say “Coordinates have already been updated”, say “We assume coordinates have already been updated”. This is particularly important for publically-visible functions.
-	E. Comment out code you want to leave in the source for some reason by surrounding it with lines “#ifdef NOMORE” or “#ifdef NOTYET” or some such and “#endif”. This is much better than using genuine comment delimiters because “#if”s nest properly; comments don’t. And these #ifdefs are better than “#if 0” because they say WHY the code is commented out; use “#if 0” only if you’re certain the commenting out is VERY temporary.
+	* Comments describing conceptually what difficult blocks of code do, as opposed to comments describing on a low level what individual lines of code do, are extremely important. Take as much space as you need for such comments. If you feel they interrupt the flow of the code too much, put them at the top of the function and refer to them with a short comment where they apply. And don't forget that entire functions very often qualify as "difficult blocks of code"!
+	* Comments trailing code on the same line should be tabbed well to the right of the code, but of course try to keep a fair amount of the comment in the window.
+	* Comments pointing out things that will need attention later should begin with something distinctive. I used to begin them with “??”; these days, this could conflict with the ANSI/ISO C trigraph syntax, but in practice, that’d hardly ever be a problem. Another idea is to use C++ syntax (start each line with “//”): then you can be sure to find these comments by turning off C++ compatability! Finally, comments of this type that REALLY shouldn’t be forgotten should be in all caps.
+	* Comments in a function should not assume that the writer _knows_ how the function is being used (how can you know what someone who adds a call to your function five years from now is going to use it?); but they can certainly say how the function _should_ be used. For example, at the top of the function, don’t say “Coordinates have already been updated”, say “We assume coordinates have already been updated”. This is particularly important for publically-visible functions.
+	* Comment out code you want to leave in the source for some reason by surrounding it with lines “#ifdef NOMORE” or “#ifdef NOTYET” or some such and “#endif”. This is much better than using genuine comment delimiters because “#if”s nest properly; comments don’t. And these #ifdefs are better than “#if 0” because they say WHY the code is commented out; use “#if 0” only if you’re certain the commenting out is VERY temporary.
 
 VIII. Portability
 --------------
-	A. Unless there’s a very good reason not to, to enhance portability, write in ANSI/ISO standard C. Take full advantage of what it offers, but know and be careful about what it doesn’t guarantee. Of course, entire books have been written about this; here are a few brief thoughts, plus some references.
+	* Unless there’s a very good reason not to, to enhance portability, write in ANSI/ISO standard C. Take full advantage of what it offers, but know and be careful about what it doesn’t guarantee. Of course, entire books have been written about this; here are a few brief thoughts, plus some references.
 		1. Comments: I’ve seen several instances of people using C++-style comments (everything on a line after “//”) in Nightingale. I know this usage is likely to become standard C, but for now, please don’t, except perhaps for special comments you want to be able to find later (see the section on comments). 
 		2. Library Functions: The  ANSI/ISO C library functions are extensive and powerful; use them whenever possible. But one thing to be careful of: according to  ANSI/ISO, the formatted input functions (the scanf family) and the string-to-number conversion functions (atof, atoi, and atol) have “undefined behavior” in some cases, for example, if the string doesn’t represent a legal number. In  ANSI/ISO-speak, “undefined behavior” means “can do anything including crash”! The only solution is to avoid using these functions. Instead of atof, atoi, and atol, use strtod, strtol, and strtol, respectively. The scanf family is harder to avoid; comments, anyone?
 		3. As far as I know, you can't buy the standard itself for less than $300, but it's reprinted in Schildt's The Annotated ANSI C Standard (Osborne). Schildt’s annotations are extensive but almost useless because they’re addressed to C beginners. On the other hand, the standards committee also put out a "rationale" document explaining their decisions: it’s excellent, and currently available free on the World-Wide Web. Harbison and Steele’s C: A Reference Manual (Prentice Hall) doesn’t reprint the standard, but it contains detailed systematic comments on it, incomparably superior to Schildt’s. Harbison and Steele’s fourth edition also discusses “ISO C Amendment 1” and compatability with C++.
-	B. As much as possible, avoid characters outside of ASCII, i.e., 0x80 and above. Windows character sets are completely incompatible with Mac ones, except for the ASCII subset. Specifically, in English-speaking locales and Western Europe, Windows uses Windows Latin 1, a.k.a. “ANSI”: that character set is totally different from Macintosh Roman. (However, it’s quite similar to -- essentially, a superset of -- the ISO 8859-1 character set that UNIX uses and that Unicode includes.)
+	* As much as possible, avoid characters outside of ASCII, i.e., 0x80 and above. Windows character sets are completely incompatible with Mac ones, except for the ASCII subset. Specifically, in English-speaking locales and Western Europe, Windows uses Windows Latin 1, a.k.a. “ANSI”: that character set is totally different from Macintosh Roman. (However, it’s quite similar to -- essentially, a superset of -- the ISO 8859-1 character set that UNIX uses and that Unicode includes.)
 
 IX. Miscellany
 --------------
-	A. Write what you mean as precisely and as readably as possible.  For example, don’t write “0” when you mean “NULL” or “0L”.  Do NOT write a loop that’s exited only by break or jumping out of it as “for ( ; ; )” -- there are good reasons for having such a loop, but “while (TRUE)” is much, much easier to understand.
+	* Write what you mean as precisely and as readably as possible.  For example, don’t write “0” when you mean “NULL” or “0L”.  Do NOT write a loop that’s exited only by break or jumping out of it as “for ( ; ; )” -- there are good reasons for having such a loop, but “while (TRUE)” is much, much easier to understand.
 		1. An important special case of writing readable code: “Magic numbers” are a no-no!  In most cases, a perfectly good way to avoid one is to give it a descriptive name and put it in a #define, with a comment. If the #define "should" go in a header file and you don't want to bother right now, it's much better to put the #define in the source file than to use the magic number: once the #define exists, it can easily be moved to the appropriate place later without someone having to figure out what the code does.
 		2. For macros that want to consist of full or multiple C statements, the most robust syntax is along the lines of
 
@@ -94,8 +91,8 @@ IX. Miscellany
 
 		so you don't have to worry about semi-colons and if...else statements ending up wierd.
 
-	B. Instead of writing a series of #defines for related things whose values must be distinct integers but otherwise don't matter, you should probably use enum instead. (But be careful with enums: if you #define a symbol to one value and enum it to another, your development system may not tell you (at least, THINK C didn’t a couple of years ago), and the result may be a hard-to-diagnose bug.)
-	C. Re datatypes, use type Byte (=unsigned char) for binary data -- e.g., buffers -- only. Don’t declare variables that contain character data as Byte, since the definition of a character is likely to change someday to wchar_t or to “unsigned short”, in order to support Unicode.
+	* Instead of writing a series of #defines for related things whose values must be distinct integers but otherwise don't matter, you should probably use enum instead. (But be careful with enums: if you #define a symbol to one value and enum it to another, your development system may not tell you (at least, THINK C didn’t a couple of years ago), and the result may be a hard-to-diagnose bug.)
+	* Re datatypes, use type Byte (=unsigned char) for binary data -- e.g., buffers -- only. Don’t declare variables that contain character data as Byte, since the definition of a character is likely to change someday to wchar_t or to “unsigned short”, in order to support Unicode.
 	D. Re datatypes, don’t overuse casts. A cast, of course, tells the compiler “don’t worry about the type of this, I know what I’m doing” -- but you might be wrong.
 	E. Ranges of nodes in the main data structure or any list should be described with a “from” link that’s INSIDE the range and a “to” link that’s  OUTSIDE the range, so the range can be handled with something like “for (pL = from; pL!=to; pL = RightLINK(pL))”.
 	F. Resist the temptation to assign a variable in the test part of an “if”. I suppose it’s wonderfully idiomatic, but after 10 years of writing C, I still find this style is almost always harder to read than assigning it in a separate statement, then testing it.
