@@ -27,8 +27,8 @@ Naming and spelling conventions
 
 		* NAME_DLOG signifies a dialog ID
 		* NAME_ALRT signifies an alert ID
-		c. XM_NAME signifies an item in a menu that starts with the letter X
-		d. I_NAME signifies a DITL item ID
+		* XM_NAME signifies an item in a menu that starts with the letter X
+		* I_NAME signifies a DITL item ID
 * variableNames
 	* Follow the Mac "camelCase" standard. All variable names begin with a lowercase letter.  If it's made up of several words (like ‘note’ and ‘count’), capitalize the first letter of each word other than the first (as in ‘noteCount’ or ‘doneFlag’).
 	* Avoid underlines: the camelCase convention achieves the same thing in fewer characters.
@@ -78,24 +78,23 @@ Portability
 --------------
 * Unless there’s a very good reason not to, to enhance portability, write in ANSI/ISO standard C. Take full advantage of what it offers, but know and be careful about what it doesn’t guarantee. Of course, entire books have been written about this; here are a few brief thoughts, plus some references.
 	* Library Functions: The  ANSI/ISO C library functions are extensive and powerful; use them whenever possible. But one thing to be careful of: according to  ANSI/ISO, the formatted input functions (the scanf family) and the string-to-number conversion functions (atof, atoi, and atol) have “undefined behavior” in some cases, for example, if the string doesn’t represent a legal number. In  ANSI/ISO-speak, “undefined behavior” means “can do anything including crash”! The only solution is to avoid using these functions. Instead of atof, atoi, and atol, use strtod, strtol, and strtol, respectively. The scanf family is harder to avoid; comments, anyone?
-	* As far as I know, you can't buy the standard itself for less than $300, but it's reprinted in Schildt's The Annotated ANSI C Standard (Osborne). Schildt’s annotations are extensive but almost useless because they’re addressed to C beginners. On the other hand, the standards committee also put out a "rationale" document explaining their decisions: it’s excellent, and currently available free on the World-Wide Web. Harbison and Steele’s C: A Reference Manual (Prentice Hall) doesn’t reprint the standard, but it contains detailed systematic comments on it, incomparably superior to Schildt’s. Harbison and Steele’s fourth edition also discusses “ISO C Amendment 1” and compatability with C++.
+	* The best reference I know of for the C language is Harbison and Steele’s C: A Reference Manual, 5th ed. (Prentice Hall).
 * As much as possible, avoid characters outside of ASCII, i.e., 0x80 and above. Windows character sets are completely incompatible with Mac ones, except for the ASCII subset. Specifically, in English-speaking locales and Western Europe, Windows uses Windows Latin 1, a.k.a. “ANSI”: that character set is totally different from Macintosh Roman. (However, it’s quite similar to -- essentially, a superset of -- the ISO 8859-1 character set that UNIX uses and that Unicode includes.)
 
 Miscellany
 --------------
 * Write what you mean as precisely and as readably as possible.  For example, don’t write “0” when you mean “NULL” or “0L”.  Do NOT write a loop that’s exited only by break or jumping out of it as “for ( ; ; )” -- there are good reasons for having such a loop, but “while (TRUE)” is much, much easier to understand.
 	* An important special case of writing readable code: “Magic numbers” are a no-no!  In most cases, a perfectly good way to avoid one is to give it a descriptive name and put it in a #define, with a comment. If the #define "should" go in a header file and you don't want to bother right now, it's much better to put the #define in the source file than to use the magic number: once the #define exists, it can easily be moved to the appropriate place later without someone having to figure out what the code does.
-	* For macros that want to consist of full or multiple C statements, the most robust syntax is along the lines of
+* For macros that want to consist of full or multiple C statements, the most robust syntax is along the lines of
 
-	#define FOO(a,b)  do { something(a); something(b) } while(FALSE)
+	  \#define FOO(a,b)  do { something(a); something(b) } while(FALSE)
 
 	so you don't have to worry about semi-colons and if...else statements ending up wierd.
-
 * Instead of writing a series of #defines for related things whose values must be distinct integers but otherwise don't matter, you should probably use enum instead. But be careful with enums: if you #define a symbol to one value and enum it to another, your development system may not tell you (at least, THINK C didn’t, many years ago), and the result may be a hard-to-diagnose bug.
 * Re datatypes, use type Byte (=unsigned char) for binary data -- e.g., buffers -- only. Don’t declare variables that contain character data as Byte, since the definition of a character is likely to change someday to wchar_t or to “unsigned short”, in order to support Unicode.
 * Re datatypes, don’t overuse casts. A cast, of course, tells the compiler “don’t worry about the type of this, I know what I’m doing” -- but you might be wrong.
 * Ranges of nodes in the main data structure or any list should be described with a “from” link that’s INSIDE the range and a “to” link that’s  OUTSIDE the range, so the range can be handled with something like “for (pL = from; pL!=to; pL = RightLINK(pL))”.
-* Resist the temptation to assign a variable in the test part of an “if”. I suppose it’s wonderfully idiomatic, but after 10 years of writing C, I still find this style is almost always harder to read than assigning it in a separate statement, then testing it.
+* Resist the temptation to assign a variable in the test part of an “if”. I suppose it’s wonderfully idiomatic, but after 20 years of writing C, I still find this style is almost always harder to read than assigning it in a separate statement, then testing it.
 * Don’t worry about over-parenthesizing complex expressions. If you have to look up the precedence rules to see whether parentheses are really necessary, just put them in so the next person to look at the code doesn’t have to look them up -- or, worse, fail to look them up and misunderstand the code as a result. Again see Maguire.
 * Don’t write “if (Boolean expression==FALSE) ...” and “if (Boolean expression==TRUE) ...”; just write “if (!Boolean expression) ...” and “if (Boolean expression) ...” Clarity aside, if the Boolean expression has a value other than 0 or 1, it will fail to equal either FALSE or TRUE ! This is particularly insidious if the expression is just a function call. Again see Maguire.
 * Arrange functions in modules by level consistently: in Nightingale, always lower-level-first, so definitions of calling functions follow definitions of those they call. Being consistent about it can save someone reading the code a lot of time.
