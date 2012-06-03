@@ -1,11 +1,12 @@
 Development
 -----------
 
-The main areas of work seem to be:
+The main areas of work seem to be (these are not necessarily discrete chunks of work):
 * Music drawing
 * Operating system
 * resource file (bundle) elimination
 * User interface
+
 (these last two imply redesigning graphics bitmaps for icons, etc.)
 
 Target environment(s)		
