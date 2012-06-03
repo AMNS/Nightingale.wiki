@@ -4,7 +4,7 @@ Development
 The main areas of work seem to be:
 * Music drawing
 * Operating system
-* ??I forget
+* resource file (bundle) elimination
 * User interface
 
 Target environment(s)		
@@ -25,9 +25,9 @@ Development Environment
 -----------------------
 * Xcode. Initially, 4.2 is preferred; 3.2 should be okay too, though projects probably aren't backwards compatible (are they?)
 
-Graphics toolkit (C++)
-----------------------
-* Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; straight Quartz 2D; others? 
+Graphics toolkit
+----------------
+Quartz 2D
 
 TO DO
 -----
@@ -37,3 +37,7 @@ TO DO
 * Automated testing framework.
 * eliminate Resource (rsrc) files in favor of property list (PList, or other plain text file) and bitmap image files.
 
+PUNT
+----
+__Graphics toolkit (C++, cross-platform, 3rd party)__
+* Candidates: [Cairo](http://cairographics.org/), QT, GTK, JUCE, emd; others? 
