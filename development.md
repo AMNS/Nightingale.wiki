@@ -6,6 +6,7 @@ The main areas of work seem to be:
 * Operating system
 * resource file (bundle) elimination
 * User interface
+(these last two imply redesigning graphics bitmaps for icons, etc.)
 
 Target environment(s)		
 ---------------------
