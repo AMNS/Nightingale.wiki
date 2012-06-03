@@ -1,7 +1,7 @@
 Development
 -----------
 
-The main areas of work seem to be (these are not necessarily discrete chunks of work):
+The main areas of work for bringing Ngale into the 2nd decade of the 21st century --- i.e., running native on Intel processors -- seem to be (these are not necessarily discrete chunks of work):
 * Music drawing
 * Operating system
 * resource file (bundle) elimination
