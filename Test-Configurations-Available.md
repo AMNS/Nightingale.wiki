@@ -13,5 +13,7 @@ Geoff Chirgwin:
 * Input/output peripherals: Brother MFC-J6910DW large format duplex scanner/printer (WiFi interface)
 
 David Gottlieb:
-* xcode 2.5 on a Macbook Pro running Leopard; ?? running Snow Leopard
-
+* Macbook Pro 2.5 GHz Intel Core 2 Duo running 10.5.8; has Xcode 2.5 installed
+* Mac Mini 2.53 GHz Intel Core 2 Duo running 10.6.8; has Xcode 3.2.6 installed
+* Macbook Pro 2.16 GHz Intel Core Duo running 10.4.11; has Xcode 2.5 installed
+* Peripherals include various printers, MIDI interfaces and keyboards
