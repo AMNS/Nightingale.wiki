@@ -2,7 +2,7 @@ I. Nightingale Coding Conventions
 =================================
 Original version: Nightingale Technical Note #2, by Don Byrd, revised 26 December 1996
 
-Open-source-project version *IN PROGRESS*: 1 June 2012
+Open-source-project version *IN PROGRESS*: 6 June 2012
 	
 In General
 --------------
@@ -22,6 +22,7 @@ Naming and spelling conventions
   * Use "sequence" instead of "seq". But this could go the other way: "seq" saves five characters, and it could be clear, depending on context.
 * Names that refer to how many of something there are of something should include the word "Count": e.g., CountBeamable, not BeamableNumber. "Count" is much clearer than "Number"; it's also the convention the Mac toolbox routines follow. Similarly, functions that deliver an indexed value should have standardized names. In Mac toolbox routines, this would be (for a CountFoo function) GetIndFoo. However, this is confusing to read: a better solution is GetNthFoo.
 (You might also have GetNthFooQuick. The former would do bounds checking on its index and other arguments; the latter wouldn't, under the assumption it's being called in a situation where the argument has previously been determined to be legal. Presumably GetNthFoo would just check the arguments, then call GetNthFooQuick.)
+* Acronyms that appear in names should be in all capitals! "Midi" is a size between "mini" and "maxi". The acronym for Musical Instrument Digital Interface is "MIDI".
 * CONSTANT_NAMES
 	* Constants should be in all capitals, e.g., MAXBLOCKS. Feel free to use embedded underlines for clarity.  For resources, follow the name with the resource type, e.g., MAXNOTES_ALRT; if the resource type uses characters that aren't legal in names, come as close as you can, e.g., end with _STRS for type “STR#”. Otherwise, wherever appropriate, precede the name with a standard class abbreviation, for example VM_ and EM_ for View Menu and Edit Menu constants.
 
@@ -34,10 +35,12 @@ Naming and spelling conventions
 	* Avoid underlines: the camelCase convention achieves the same thing in fewer characters.
 	* We use partial “Hungarian notation”: if something is a pointer, the name should indicate it by starting with the letter ‘p’  (i.e., pNode). If it’s a link, it should end with ‘L’ (and should NOT start with ‘p’, except for the conventional ‘pL’!). Do not call a Point ‘p’, call it ‘pt’!
 * FunctionNames
-	* Follow the Mac "CamelCase" standard of starting each word of the name (including the first) with a capital letter.
+	* Follow the Mac "CamelCase" standard of starting each word of the name (including the first) with a capital letter. Avoid underlines.
 	* Names built from noun and verb words should be of the form VerbNoun (e.g., FixNodes and PlayNotes rather than NodeFix or NotePlay).  This emphasizes the verb, implying that the function DOES something as opposed to being something.
 	* Avoid underlines: the CamelCase convention achieves the same thing in fewer characters.
 	* Predicates should have names that suggest they’re predicates, e.g., IsAfter or ShouldDrawBarline. The names should also suggest in which case the predicate returns TRUE, e.g., GoodValue instead of CheckValue -- or even better, in view of the previous rule, IsGoodValue.
+* FileNames
+	* Follow the Mac "CamelCase" standard of starting each word of the name (including the first) with a capital letter. Avoid underlines.
 
 Use of whitespace
 --------------
