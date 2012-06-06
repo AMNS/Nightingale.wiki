@@ -1,13 +1,11 @@
-I. Nightingale Coding Conventions
+Nightingale Coding Conventions
 =================================
-Original version: Nightingale Technical Note #2, by Don Byrd, revised 26 December 1996
-
-Open-source-project version *IN PROGRESS*: 6 June 2012
+NB: This document is based on Nightingale Technical Note #2, by Don Byrd, revised 26 December 1996. A long time ago -- and in places, it still needs updating from what made sense in the 1990's.
 	
 In General
 --------------
-* Naturally, the “purest” examples of our coding conventions are in the files written entirely (or almost entirely) by me, especially DebugXXX.c, MIDIXXX.c, and RTRhythmDur.c. The least pure by far are in Doug McKenna’s code. (These are pure examples of coding conventions alright, but they’re his, not mine or AMNS’.)
-* I strongly recommend Steve Maguire’s Writing Solid Code (Microsoft Press, 1993). It not only contains a tremendous amount of excellent advice on every aspect of “writing solid code”, including coding style, but it’s exceptionally readable and to-the-point: he doesn’t waste your time. One observation he makes that justifies a lot of the following guidelines is that it's very likely that at some point someone who knows less about the program than you do will need to understand your code; it's also quite possible that they won't be an outstanding programmer. As Maguire puts it, "Write code for the 'average' programmer."
+* Naturally, the “purest” examples of our coding conventions are in the files written entirely (or almost entirely) by me, especially DebugXXX.c, MIDIXXX.c, and RTRhythmDur.c. The least pure by far are in Doug McKenna’s code. (Actually, these are pure examples of coding conventions, but they’re not Nightingale’s.)
+* DAB strongly recommends Steve Maguire’s Writing Solid Code (Microsoft Press, 1993). It not only contains a tremendous amount of excellent advice on every aspect of “writing solid code”, including coding style, but it’s exceptionally readable and to-the-point: he doesn’t waste your time. One observation he makes that justifies a lot of the following guidelines is that it's very likely that at some point someone who knows less about the program than you do will need to understand your code; it's also quite possible that they won't be an outstanding programmer. As Maguire puts it, "Write code for the 'average' programmer."
 
 Naming and spelling conventions
 --------------
