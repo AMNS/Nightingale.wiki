@@ -24,6 +24,7 @@ More detailed areas of work (moving towards NightingaleCocoa)
 * port cut/paste/clipboard to Cocoa (NSPasteboard)
 * port undo/redo to Cocoa's (NSDocument) Undo Manager
 * implement all custom cursors in Cocoa
+* port font / glyph code (should use only Briard to start)
 * overhaul all MIDI code (instrument input, etc). and port to straight CoreMIDI
 * document reading/writing/translation; get Nightingale's internal document model to jibe with NSDocument
 * redesign all icons and cursors for latter day screens
