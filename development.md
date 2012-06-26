@@ -13,7 +13,7 @@ More detailed areas of work (moving towards NightingaleCocoa)
 -------------------------------------------------------------
 ### Nightingale
 * clean up all unreached/uncompiled code
-* standardize all C code (and port C++ code in favor of C if possible)
+* standardize all C code (and port C++ code in favor of C if possible-- according to github, Nightingale is 89.1% C and only 4.1% C++ as of this writing)
 * think through possible incompatibilities (endian issues, for example)
 
 ### NightingaleCocoa
