@@ -19,7 +19,7 @@ More detailed areas of work (moving towards NightingaleCocoa)
 ### NightingaleCocoa
 * port drawing routines from QuickDraw to Quartz 2D
 * extract all resources (bitmaps, strings, etc) from resource bundle (Nightingale.rsrc)
-* recreate all dialog windows, palette in Cocoa/XCode 4.5 interface builder
+* recreate all dialog windows, palette in Cocoa/XCode 4.5 interface builder (when importing strings from old resource bundle, groundwork should be laid for localization of user message strings)
 * port all user interactions to Cocoa (including menu actions, object dragging, etc)
 * port cut/paste/clipboard to Cocoa (NSPasteboard)
 * port undo/redo to Cocoa's (NSDocument) Undo Manager
