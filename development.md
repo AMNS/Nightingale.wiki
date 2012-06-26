@@ -9,6 +9,25 @@ The main areas of work for bringing Ngale into the 2nd decade of the 21st centur
 
 (these last two imply redesigning graphics bitmaps for icons, etc.)
 
+More detailed areas of work (moving towards NightingaleCocoa)
+-------------------------------------------------------------
+### Nightingale
+* clean up all unreached/uncompiled code
+* standardize all C code (and port C++ code in favor of C if possible)
+* think through possible incompatibilities (endian issues, for example)
+
+### NightingaleCocoa
+* port drawing routines from QuickDraw to Quartz 2D
+* extract all resources (bitmaps, strings, etc) from resource bundle (Nightingale.rsrc)
+* recreate all dialog windows, palette in Cocoa/XCode 4.5 interface builder
+* port all user interactions to Cocoa (including menu actions; object dragging and clipboard will likely be big chunks of work)
+* implement all custom cursors in Cocoa
+* overhaul all MIDI code (instrument input, etc). and port to straight CoreMIDI
+* document reading/writing/translation; get Nightingale's internal document model to jibe with NSDocument
+* redesign all icons and cursors for latter day screens
+* re-implement debugging helper routines and object inspection browser in a sensible, contemporary way
+* re-create help file (as MacOS help HTML)
+
 Target environment(s)		
 ---------------------
 * Required: MacOS Snow Leopard, Lion, and Mountain Lion (10.6 - 10.8), Intel only (32 or 64 bit)
