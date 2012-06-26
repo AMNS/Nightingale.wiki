@@ -29,6 +29,7 @@ More detailed areas of work (moving towards NightingaleCocoa)
 * document reading/writing/translation; get Nightingale's internal document model to jibe with NSDocument
 * redesign all icons and cursors for latter day screens
 * re-implement debugging helper routines and object inspection browser in a sensible, contemporary way
+* port printing / PostScript routines (this should be straightforward with Quartz)
 * re-create help file (as MacOS help HTML)
 
 Target environment(s)		
