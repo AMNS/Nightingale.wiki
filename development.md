@@ -23,11 +23,11 @@ More detailed areas of work (moving towards NightingaleCocoa)
 * port all user interactions to Cocoa (including menu actions, object dragging, etc)
 * port cut/paste/clipboard to Cocoa (NSPasteboard)
 * port undo/redo to Cocoa's (NSDocument) Undo Manager
-* implement all custom cursors in Cocoa
+* implement all custom cursors in Cocoa (ideally these should be redesigned, but the old PICT bitmaps from the resource bundle will get us started)
 * port font / glyph code (should use only Briard to start)
 * overhaul all MIDI code (instrument input, etc). and port to straight CoreMIDI
 * document reading/writing/translation; get Nightingale's internal document model to jibe with NSDocument
-* redesign all icons and cursors for latter day screens
+* redesign all icons and cursors for latter day screens (for resolution independence, these should be implemented using a vector file format supported by NSImage-- such as EPS-- rather than bitmaps)
 * re-implement debugging helper routines and object inspection browser in a sensible, contemporary way
 * port printing / PostScript routines (this should be straightforward with Quartz)
 * re-create help file (as MacOS help HTML)
