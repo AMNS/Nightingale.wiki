@@ -20,7 +20,9 @@ More detailed areas of work (moving towards NightingaleCocoa)
 * port drawing routines from QuickDraw to Quartz 2D
 * extract all resources (bitmaps, strings, etc) from resource bundle (Nightingale.rsrc)
 * recreate all dialog windows, palette in Cocoa/XCode 4.5 interface builder
-* port all user interactions to Cocoa (including menu actions; object dragging and clipboard will likely be big chunks of work)
+* port all user interactions to Cocoa (including menu actions, object dragging, etc)
+* port cut/paste/clipboard to Cocoa (NSPasteboard)
+* port undo/redo to Cocoa's (NSDocument) Undo Manager
 * implement all custom cursors in Cocoa
 * overhaul all MIDI code (instrument input, etc). and port to straight CoreMIDI
 * document reading/writing/translation; get Nightingale's internal document model to jibe with NSDocument
