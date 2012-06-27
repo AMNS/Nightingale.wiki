@@ -9,28 +9,11 @@ The main areas of work for bringing Ngale into the 2nd decade of the 21st centur
 
 (these last two imply redesigning graphics bitmaps for icons, etc.)
 
-More detailed areas of work (moving towards NightingaleCocoa)
+More detailed areas of work
 -------------------------------------------------------------
-### Nightingale
 * clean up all unreached/uncompiled code
 * standardize all C code (and port C++ code in favor of C if possible-- according to github, Nightingale is 89.1% C and only 4.1% C++ as of this writing)
 * think through possible incompatibilities (endian issues, for example)
-
-### NightingaleCocoa
-* port drawing routines from QuickDraw to Quartz 2D
-* extract all resources (bitmaps, strings, etc) from resource bundle (Nightingale.rsrc)
-* recreate all dialog windows, palette in Cocoa/XCode 4.5 interface builder (when importing strings from old resource bundle, groundwork should be laid for localization of user message strings)
-* port all user interactions to Cocoa (including menu actions, object dragging, etc)
-* port cut/paste/clipboard to Cocoa (NSPasteboard)
-* port undo/redo to Cocoa's (NSDocument) Undo Manager
-* implement all custom cursors in Cocoa (ideally these should be redesigned, but the old PICT bitmaps from the resource bundle will get us started)
-* port font / glyph code (should use only Briard to start)
-* overhaul all MIDI code (instrument input, etc). and port to straight CoreMIDI
-* document reading/writing/translation; get Nightingale's internal document model to jibe with NSDocument
-* redesign all icons and cursors for latter day screens (for resolution independence, these should be implemented using a vector file format supported by NSImage-- such as EPS-- rather than bitmaps)
-* re-implement debugging helper routines and object inspection browser in a sensible, contemporary way
-* port printing / PostScript routines (this should be straightforward with Quartz)
-* re-create help file (as MacOS help HTML)
 
 Target environment(s)		
 ---------------------
