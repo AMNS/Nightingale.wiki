@@ -6,11 +6,7 @@ The main areas of work for bringing Ngale into the 2nd decade of the 21st centur
 * Operating system
 * resource file (bundle) elimination
 * User interface
-
 (these last two imply redesigning graphics bitmaps for icons, etc.)
-
-More detailed areas of work
--------------------------------------------------------------
 * clean up all unreached/uncompiled code
 
 Target environment(s)		
