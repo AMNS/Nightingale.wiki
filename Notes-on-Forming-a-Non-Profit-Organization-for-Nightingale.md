@@ -13,6 +13,7 @@ project; at a minimum, to hold rights to the code
 	Indiana is easiest, esp. for Don to handle, and seems OK
 
 * Step-by-step instructions
+	- Nolo
 		- http://www.nolo.com/legal-encyclopedia/forming-nonprofit-corporation-indiana-36062.html
 	- Citizen Media Law Project: Forming a Nonprofit Corporation in Indiana
 		- http://www.citmedialaw.org/legal-guide/indiana/forming-nonprofit-corporation-indiana
