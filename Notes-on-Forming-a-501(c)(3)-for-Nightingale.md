@@ -4,20 +4,34 @@
 	- IRS publications f1023 (form), i1023 (instructions), p4220 (booklet on applying)
 	- ...maybe also pub. 557, Tax-Exempt Status for Your Organization?
 	- Info on 501(c)(3)'s specifically for open source projects
+		- Q: can we get a sample application for an open-source organization? It might be VERY helpful!
 		- Google "501(c)(3) open source" => lots of promising webpages
 		- e.g., http://www.linkedin.com/answers/startups-small-businesses/incorporation/STR_INC/695741-8919
-		- Q: can we get a sample application for an open-source organization? It might be VERY helpful!
+		- http://blog.cashmusic.org/2011/06/23/the-tough-road-to-501c3-status-for-open-source/
+			- Uh-oh!! "CASH Music finished its state-level nonprofit filings in January of
+			2009, and we promptly proceeded to file for federal 501(c)(3) status a few weeks
+			later in February..." It really sounds like they know what they're doing (more
+			than we do), but as of mid-April, they're still waiting for the IRS to decide
+			:-( .  And several comments on this page refer to similar experiences :-( . 
+			Apparently the IRS has been reviewing its policies on 501(c)(3) status for
+			entities doing open-source software for a very long time, and they haven't
+			decided on their (new?) policy :-( .
+			- Q: Perhaps we should consider a path other than going for 501(c)(3)? Ideas:
+				1. Since CASH Music does open-source _music_ software, join them? Not that
+				that would necessarily save much time/effort getting 501(c)(3) status.
+				2. Forget 501(c)(3) completely.
+
 
 * David's links from April:
-	http://www.irs.gov/charities/charitable/article/0,,id=96099,00.html   - Exemption Requirements - Section 501(c)(3) Orgs
-	http://www.irs.gov/charities/charitable/article/0,,id=175418,00.html   - Exempt Purposes - Section 501(c)(3)
-	http://www.irs.gov/charities/article/0,,id=96109,00.html   - Application for Recognition of Exemption
-	http://www.irs.gov/charities/article/0,,id=96210,00.html   - Application Process
+	* http://www.irs.gov/charities/charitable/article/0,,id=96099,00.html   - Exemption Requirements - Section 501(c)(3) Orgs
+	* http://www.irs.gov/charities/charitable/article/0,,id=175418,00.html   - Exempt Purposes - Section 501(c)(3)
+	* http://www.irs.gov/charities/article/0,,id=96109,00.html   - Application for Recognition of Exemption
+	* http://www.irs.gov/charities/article/0,,id=96210,00.html   - Application Process
 	
-	http://www.form1023help.com/	- Info from the author of book "Prepare Your Own 501(c)(3) Application"
-	http://www.wikihow.com/Start-a-501c3-Nonprofit-Organization
-	http://www.wikihow.com/Get-a-Federal-Tax-ID-%28USA%29
-	http://www.501c3.org/
+	* http://www.form1023help.com/	- Info from the author of book "Prepare Your Own 501(c)(3) Application"
+	* http://www.wikihow.com/Start-a-501c3-Nonprofit-Organization
+	* http://www.wikihow.com/Get-a-Federal-Tax-ID-%28USA%29
+	* http://www.501c3.org/
 	
 * Organization
 	- Form: must be corporation, trust, or unincorporated association
