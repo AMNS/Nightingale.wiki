@@ -44,8 +44,7 @@ project; at a minimum, to hold rights to the code
 			and restrictive, and penalties for violations are stiff => important to be a
 			public charity! But it's not completely obvious how we'd qualify as a public
 			charity; can we get info from other open-source organizations?
-		- Q: Does this affect application for incorporation? Probably not, in which case
-			it's not urgent
+		- Q: Does this affect application for incorporation? Probably not, so it can wait
 		
 * Other Non-Profit/Tax-Exempt Organizations
 	Non-profit organizations include corporations, trusts, limited liability companies,
