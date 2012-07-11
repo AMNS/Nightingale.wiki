@@ -30,8 +30,9 @@ project; at a minimum, to hold rights to the code
 * Organization
 	- Form: for 501(c)(3), must be corporation, trust, or unincorporated association
 	- Organizing docs: respectively, articles of incorporation, trust documents, articles of association
-	- Q: Which one? unincorporated might be the simplest/cheapest; but corporation is
-		probably best, many how-to documents assume it, and it's pretty simple/cheap
+	- Q+A: Which one? unincorporated might be the simplest/cheapest; but corporation is
+		probably best, many how-to documents assume it, and it's pretty simple/cheap.
+		Resolution: It'll be a corporation.
 	- Organizing docs must:
 		- limit purposes to those described in Sec. 501(c)(3) of IRC
 		- not expressly permit unrelated activities
@@ -52,17 +53,22 @@ project; at a minimum, to hold rights to the code
 	1. Choose 3 or more directors
 		- (1) Don B.; (2) David G.; (3) Doug McK. if he agrees, else Mike Brockman?
 		- U.S. citizenship/residence may not be _required_, but clearly desirable!
-		- Q: Does Indiana law allow long-distance meetings of the Board? If not,
-			it could be a serious problem!
+		- Q+A: Does Indiana law allow long-distance meetings of the Board? If not,
+			it could be a serious problem! Resolution: According to IC 23-17-15-1,
+			unless corporation's own rules forbid it, the Board can allow meetings via
+			any means such that all directors can hear the others.
 	2. Choose a name
 		- Indiana requirements: not too similar to existing corp. name; must include
 			"corporation," "incorporated," "limited," "company," or abbrev.
-		- Q: "Avian (or Advanced?) Music Notation Foundation, Inc." (AMNF)? Or... ?
+		- Q+A: "Avian (or Advanced?) Music Notation Foundation, Inc." (AMNF)? Or... ?
+			Resolution: we'll be "Avian blah blah, Inc." unless there's a "too similar"
+			problem
 	3. Prepare and file nonprofit articles of incorporation
 		- ??
 
 * Miscellaneous
-	- Q: Is it worth talking to a lawyer before filing?
+	- Q+A: Is it worth talking to a lawyer before filing? Resolution: Very likely not,
+		but double-check Nolo book.
 	- Q: Is it desirable to apply for an EIN right away? Any reason not to?
 
 * Responsibilities (at least for 501(c)(3)): recordkeeping, annual filing, disclosure
@@ -95,6 +101,10 @@ Questions for obtaining an Employer Identification Number (EIN) (from form SS-4)
 
 Checklist: What to Submit
 -------------------------
+
+- Cover letter
+
+- Articles of incorporation
 
 - Bylaws or other rules of operation and amendments 
 
