@@ -51,6 +51,8 @@ project; at a minimum, to hold rights to the code
 	1. Choose 3 or more directors
 		- (1) Don B.; (2) David G.; (3) Doug McK. if he agrees, else Mike Brockman?
 		- U.S. citizenship/residence may not be _required_, but clearly desirable!
+		- Q: Does Indiana law allow long-distance meetings of the Board? If not,
+			it could be a serious problem!
 	2. Choose a name
 		- Indiana requirements: not too similar to existing corp. name; must include
 			"corporation," "incorporated," "limited," "company," or abbrev.
