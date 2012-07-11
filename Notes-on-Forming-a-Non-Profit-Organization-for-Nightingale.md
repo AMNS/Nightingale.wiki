@@ -40,7 +40,10 @@ project; at a minimum, to hold rights to the code
 		on disolution -- should/must be to another nonprofit)
 	- Exempt purpose: one or more, stated in organizing docs
 	- Also classified (by IRS) as "private foundation" or "public charity"
-		- We'd probably be a private foundation
+		- Q: According to the Nolo book, rules for private foundations are very complicated
+			and restrictive, and penalties for violations are stiff => important to be a
+			public charity! But it's not completely obvious how we'd qualify as a public
+			charity; can we get info from other open-source organizations?
 		
 * Other Non-Profit/Tax-Exempt Organizations
 	Non-profit organizations include corporations, trusts, limited liability companies,
