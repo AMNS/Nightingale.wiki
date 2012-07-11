@@ -48,6 +48,7 @@ project; at a minimum, to hold rights to the code
 	Your Organization).
 	
 * Steps to form an Indiana non-profit (according to Nolo)
+	- Cf. a more detailed checklist, on the CDROM accompanying their book
 	1. Choose 3 or more directors
 		- (1) Don B.; (2) David G.; (3) Doug McK. if he agrees, else Mike Brockman?
 		- U.S. citizenship/residence may not be _required_, but clearly desirable!
