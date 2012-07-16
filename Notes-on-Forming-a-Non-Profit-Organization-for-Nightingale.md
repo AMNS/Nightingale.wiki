@@ -8,6 +8,28 @@ project; at a minimum, to hold rights to the code
 		- NB: could take years to get IRS approval!: cf. CASH Music blog, cited in
 			our Notes on Forming a 501(c)(3) for Nightingale
 		- ...but important to organize in way that's compatible with it
+		- Actually, it's very possible we'd _never_ get IRS approval! Adam Dingle/Yorba sez:
+			- Yorba's lawyers think _they_ never will. We might want to consider finding an
+				existing company to act as our fiscal sponsor rather than creating own
+				organization, e.g.: Software Freedom Conservancy (http://sfconservancy.org);
+				Software in the Public Interest (http://www.spi-inc.org);
+				Apache Software Foundation (http://www.apache.org)
+		- Finding an existing company as fiscal sponsor sounds like a damn good idea!
+		- Info on potential fiscal sponsors
+			- Software Freedom Conservancy (http://sfconservancy.org)
+				- Services offered to assoc. projs.: accept donations, hold funds, hold
+					assets (incl. intangible: licenses, etc.), negotiate contracts,
+					basic legal advice, administrivia, etc.
+				- Applications for project membership considered only 2x/year;
+					deadlines are 1 Feb. & 1 Sept.
+			- Software in the Public Interest (http://www.spi-inc.org)
+				- Services offered to assoc. projs.: accept donations, hold funds, hold
+					assets (incl. intangible: licenses, etc.), legal assistance, etc.
+			- Apache Software Foundation (http://www.apache.org)
+				- Services offered: ??  How to become an Apache project: ??
+
+* NOTE: _Everything below is about forming our own organization, and is irrelevant to going
+with an existing group as fiscal sponsor!_
 
 * Organize in what state?
 	Indiana is easiest, esp. for Don to handle, and seems OK
@@ -56,6 +78,7 @@ project; at a minimum, to hold rights to the code
 	- Cf. a more detailed checklist, on the CDROM accompanying their book
 	1. Choose 3 or more directors
 		- (1) Don B.; (2) David G.; (3) Doug McK. if he agrees, else Mike Brockman?
+			Other possibilities: David Alpher (ex-lawyer!), Pam Marshall, Charlie Rose?
 		- U.S. citizenship/residence may not be _required_, but clearly desirable!
 		- Q+A: Does Indiana law allow long-distance meetings of the Board? If not,
 			it could be a serious problem! Resolution: According to IC 23-17-15-1,
@@ -65,8 +88,9 @@ project; at a minimum, to hold rights to the code
 		- Indiana requirements: not too similar to existing corp. name; must include
 			"corporation," "incorporated," "limited," "company," or abbrev.
 		- Q+A: "Avian (or Advanced?) Music Notation Foundation, Inc." (AMNF)? Or... ?
-			Resolution: we'll be "Avian blah blah, Inc." unless there's a "too similar"
-			problem
+			Resolution: we'll be "Avian Music Notation Foundation, Inc." unless there's
+			a "too similar" problem. As of 2 PM, 12 July, looks like no problem, and
+			it's reserved!
 	3. Prepare and file nonprofit articles of incorporation
 		- ??
 
