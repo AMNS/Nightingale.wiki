@@ -40,7 +40,7 @@ project; at a minimum, to hold rights to the code
 			- CON: We'd have to follow the sponsor's rules. Probably not a serious problem.
 			- CON: Likely to take much longer to have _any_ formal organization vs. becoming
 				an Indiana nonprofit corporation. This is very serious.
-		- Resolution: (1) Become an Indiana nonprofit corporation ASAP. (2) Pursue fiscal
+		- RESOLUTION: (1) Become an Indiana nonprofit corporation ASAP. (2) Pursue fiscal
 			sponsorship.
 		- Adam D.: "At the Software Freedom Conservancy I know several of the directors and
 			officers (Bradley Kuhn, Stormy Peters and Karen Sandler)"
