@@ -14,22 +14,40 @@ project; at a minimum, to hold rights to the code
 				organization, e.g.: Software Freedom Conservancy (http://sfconservancy.org);
 				Software in the Public Interest (http://www.spi-inc.org);
 				Apache Software Foundation (http://www.apache.org)
-		- Finding an existing company as fiscal sponsor sounds like a damn good idea!
 		- Info on potential fiscal sponsors
 			- Software Freedom Conservancy (http://sfconservancy.org)
-				- Services offered to assoc. projs.: accept donations, hold funds, hold
+				- Services offered to assoc. projects: accept donations, hold funds, hold
 					assets (incl. intangible: licenses, etc.), negotiate contracts,
-					basic legal advice, administrivia, etc.
-				- Applications for project membership considered only 2x/year;
-					deadlines are 1 Feb. & 1 Sept.
+					basic legal advice, administrivia, etc.; apparently most are at no cost
+					to the project!
+				- Applications for project membership considered only 2x/year; deadlines
+					are 1 Feb. & 1 Sept.
 			- Software in the Public Interest (http://www.spi-inc.org)
-				- Services offered to assoc. projs.: accept donations, hold funds, hold
-					assets (incl. intangible: licenses, etc.), legal assistance, etc.
+				- Services offered to assoc. projects: accept donations, hold funds, hold
+					assets (incl. intangible: licenses, etc.), legal assistance, etc.;
+					apparently most are at no cost to the project!
+				- A board member must sponsor candidates for assoc. project
 			- Apache Software Foundation (http://www.apache.org)
 				- Services offered: ??  How to become an Apache project: ??
+				- I can't find anything on their website
+				- Michel sez "I don't know how amenable they are to hosting projects with
+					stricter license than the Apache license -- I believe the project's code
+					itself has to be APL."
+		- Advantages/disadvantages of getting a fiscal sponsor
+			- PRO: Would give us instant tax-exempt status
+			- PRO: Services some (at least SF Conservancy and Software in the Public Interest)
+				offer should be extremely helpful, esp. if free
+			- CON: We'd have to follow the sponsor's rules. Probably not a serious problem.
+			- CON: Likely to take much longer to have _any_ formal organization vs. becoming
+				an Indiana nonprofit corporation. This is very serious.
+		- Resolution: (1) Become an Indiana nonprofit corporation ASAP. (2) Pursue fiscal
+			sponsorship.
+		- Adam D.: "At the Software Freedom Conservancy I know several of the directors and
+			officers (Bradley Kuhn, Stormy Peters and Karen Sandler)"
+		- Legal advice available from Software Freedom Law Center (http://www.softwarefreedom.org)
 
-* NOTE: _Everything below is about forming our own organization, and is irrelevant to going
-with an existing group as fiscal sponsor!_
+* NOTE: Everything below is about forming our own organization, and is irrelevant to going with
+	an existing group as fiscal sponsor.
 
 * Organize in what state?
 	Indiana is easiest, esp. for Don to handle, and seems OK
@@ -77,8 +95,9 @@ with an existing group as fiscal sponsor!_
 * Steps to form an Indiana non-profit (according to Nolo)
 	- Cf. a more detailed checklist, on the CDROM accompanying their book
 	1. Choose 3 or more directors
-		- (1) Don B.; (2) David G.; (3) Doug McK. if he agrees, else Mike Brockman?
+		- Q+A: (1) Don B.; (2) David G.; (3) Doug McK. if he agrees, else Mike Brockman?
 			Other possibilities: David Alpher (ex-lawyer!), Pam Marshall, Charlie Rose?
+			#3 will be David Alpher.
 		- U.S. citizenship/residence may not be _required_, but clearly desirable!
 		- Q+A: Does Indiana law allow long-distance meetings of the Board? If not,
 			it could be a serious problem! Resolution: According to IC 23-17-15-1,
@@ -140,4 +159,3 @@ Checklist: What to Submit
 (Q: do we need any?)
 
 - Filing fee ($30)
-
