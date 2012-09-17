@@ -1,7 +1,5 @@
 DRAFT! INCOMPLETE! DRAFT!
-
 THINGS NIGHTINGALE CODE DEPENDS ON QUICKDRAW FOR - DAB, 17 Sept. 2012
-------------------------------------------------
 
 Issues:
 1. This list is based only on inspection of files in CFilesBoth alphabetically through
@@ -11,16 +9,16 @@ Issues:
 
 Only calls that say "DRAW" can immediately affect what's visible.
 
-* PenNormal()
-* PenPat(NGetQDGlobalsBlack())
-* PenMode(patXor)
-* ForeColor(Voice2Color(doc, p->voice))
-* PenSize(1, d2p(thick))
-* GetPen(&pt)
-* HidePen()
+PenNormal()
+PenPat(NGetQDGlobalsBlack())
+PenMode(patXor)
+ForeColor(Voice2Color(doc, p->voice))
+PenSize(1, d2p(thick))
+GetPen(&pt)
+HidePen()
 
-* MoveTo(xpDots, yp)
-* Move(stemSpace, 0)
+MoveTo(xpDots, yp)
+Move(stemSpace, 0)
 LineTo(r.right-1, r.top-1)							- DRAW line w/ current pen size, color, pattern
 Line(d2p(2*dhalfLn), -d2p(4*dhalfLn))				- DRAW line w/ current pen size, color, pattern
 
