@@ -7,103 +7,103 @@
 |-
 | This list is based only on inspection of files in CFilesBoth alphabetically through DrawObject; it's certainly incomplete -- ||||
 |-
-| e.g., see calls to grafPort or Gworld functions in InitNightingale.c.||||
+| e.g., see calls to grafPort or Gworld functions in InitNightingale.c. ||||
 |-
 | 
 |-
-| Prototype||Sample call||Comment
+| Prototype ||Sample call ||Comment
 |-
-| void SetOrigin(short h, short v)||SetOrigin(doc->origin.h, doc->origin.v)||
+| void SetOrigin(short h, short v) ||SetOrigin(doc->origin.h, doc->origin.v) ||
 |-
-| void SetClip(RgnHandle rgn)||SetClip(rgnHdl)||
+| void SetClip(RgnHandle rgn) ||SetClip(rgnHdl) ||
 |-
-| void GetClip(RgnHandle rgn)||GetClip(rgnHdl)||
+| void GetClip(RgnHandle rgn) ||GetClip(rgnHdl) ||
 |-
-| void ClipRect(const Rect *r)||ClipRect(&displayBox)||
-|-
-| ||||
-|-
-| void HidePen(void)||HidePen()||
-|-
-| void ShowPen(void)||??||
-|-
-| void GetPen(Point *pt)||GetPen(&pt)||
-|-
-| void PenSize(short width, short height)||PenSize(1, d2p(thick))||
-|-
-| void PenMode(short mode)||PenMode(patXor)||
-|-
-| void PenPat(const Pattern *pat)||PenPat(NGetQDGlobalsBlack())||
-|-
-| void PenNormal(void)||PenNormal()||
+| void ClipRect(const Rect *r) ||ClipRect(&displayBox) ||
 |-
 | ||||
 |-
-| void MoveTo(short h, short v)||MoveTo(xpDots, yp)||DRAW line w/ current pen size, color, pattern
+| void HidePen(void) ||HidePen() ||
 |-
-| void Move(short dh, short dv)||Move(stemSpace, 0)||DRAW line w/ current pen size, color, pattern
+| void ShowPen(void) ||?? ||
 |-
-| void LineTo(short h, short v)||LineTo(r.right-1, r.top-1)||
+| void GetPen(Point *pt) ||GetPen(&pt) ||
 |-
-| void Line(short dh, short dv)||Line(d2p(2*dhalfLn), -d2p(4*dhalfLn))||
+| void PenSize(short width, short height) ||PenSize(1, d2p(thick)) ||
 |-
-| void ForeColor(long color)||ForeColor(Voice2Color(doc, p->voice))||
+| void PenMode(short mode) ||PenMode(patXor) ||
 |-
-| ||||
+| void PenPat(const Pattern *pat) ||PenPat(NGetQDGlobalsBlack()) ||
 |-
-| void SetRect(Rect *r, short left, short top, short right, short bottom)||SetRect(&doc->growRect,0,0,SCROLLBAR_WIDTH+1,SCROLLBAR_WIDTH+1)||
-|-
-| void OffsetRect(Rect *r, short dh, short dv)||OffsetRect(&rSub, xhead-pContext->paper.left, yhead-pContext->paper.top)||
-|-
-| void InsetRect(Rect *r, short dh, short dv)||InsetRect(&rSub, -1, -1)||
-|-
-| Boolean SectRect(const Rect *src1, const Rect *src2, Rect *dstRect)||SectRect(&doc->allSheets,&r,&rem))||
-|-
-| void UnionRect(const Rect *src1, const Rect *src2, Rect *dstRect)||UnionRect(&LinkOBJRECT(pL), &rSub, &LinkOBJRECT(pL))||
-|-
-| Boolean EqualRect(const Rect *rect1, const Rect *rect2)||EqualRect(&aRect, &tempR)||
-|-
-| void FrameRect(const Rect *r)||FrameRect(&r)||DRAW
-|-
-| void PaintRect(const Rect *r)||PaintRect(&segRect)||DRAW
-|-
-| void EraseRect(const Rect *r)||EraseRect(&box)||DRAW background color/pattern(?)
-|-
-| void FillRect(const Rect *r, const Pattern *pat)||FillRect(&segRect, NGetQDGlobalsGray())||DRAW
-|-
-| void PaintRoundRect(const Rect *r, short ovalWidth, short ovalHeight)||PaintRoundRect(&leftEndRect, ovalWidth, ovalHeight)||DRAW
-|-
-| void FillRoundRect(const Rect *r, short ovalWidth, short ovalHeight, const Pattern *pat)||FillRoundRect(&segRect, rDiam, rDiam, NGetQDGlobalsGray())||DRAW
-|-
-| RgnHandle NewRgn(void)||NewRgn()||
-|-
-| void FillRgn(RgnHandle rgn, const Pattern *pat)||FillRgn(doc->background,&paperBack)||DRAW
-|-
-| void DrawPicture(PicHandle myPicture, const Rect *dstRect)||DrawPicture(pictRsrc,&r)||DRAW
-|-
-| Boolean PtInRect(Point pt, const Rect *r)||PtInRect(dragPt, &sysObjRect)||
+| void PenNormal(void) ||PenNormal() ||
 |-
 | ||||
 |-
-| void TextFont(short font)||TextFont(csFont)||
+| void MoveTo(short h, short v) ||MoveTo(xpDots, yp) ||DRAW line w/ current pen size, color, pattern
 |-
-| void TextFace(short face)||TextFace(csFace)||
+| void Move(short dh, short dv) ||Move(stemSpace, 0) ||DRAW line w/ current pen size, color, pattern
 |-
-| void TextMode(short mode)||TextMode(srcOr)||
+| void LineTo(short h, short v) ||LineTo(r.right-1, r.top-1) ||
 |-
-| void TextSize(short size)||TextSize(csSize)||
+| void Line(short dh, short dv) ||Line(d2p(2*dhalfLn), -d2p(4*dhalfLn)) ||
 |-
-| void DrawChar(short ch)||DrawChar(glyph)||DRAW in current font, size, style, mode
-|-
-| void DrawString(ConstStr255Param s)||DrawString(str)||DRAW in current font, size, style, mode
-|-
-| void DrawText(const void *textBuf, short firstByte, short byteCount)||DrawText(thisStr, 0, strlen(thisStr))||DRAW in current font, size, style, mode
-|-
-| short CharWidth(short ch)||CharWidth(noteChar)||
+| void ForeColor(long color) ||ForeColor(Voice2Color(doc, p->voice)) ||
 |-
 | ||||
 |-
-| ??||DragGrayRgn||??Can't find the prototype
+| void SetRect(Rect *r, short left, short top, short right, short bottom) ||SetRect(&doc->growRect,0,0,SCROLLBAR_WIDTH+1,SCROLLBAR_WIDTH+1) ||
+|-
+| void OffsetRect(Rect *r, short dh, short dv) ||OffsetRect(&rSub, xhead-pContext->paper.left, yhead-pContext->paper.top) ||
+|-
+| void InsetRect(Rect *r, short dh, short dv) ||InsetRect(&rSub, -1, -1) ||
+|-
+| Boolean SectRect(const Rect *src1, const Rect *src2, Rect *dstRect) ||SectRect(&doc->allSheets,&r,&rem)) ||
+|-
+| void UnionRect(const Rect *src1, const Rect *src2, Rect *dstRect) ||UnionRect(&LinkOBJRECT(pL), &rSub, &LinkOBJRECT(pL)) ||
+|-
+| Boolean EqualRect(const Rect *rect1, const Rect *rect2) ||EqualRect(&aRect, &tempR) ||
+|-
+| void FrameRect(const Rect *r) ||FrameRect(&r) ||DRAW
+|-
+| void PaintRect(const Rect *r) ||PaintRect(&segRect) ||DRAW
+|-
+| void EraseRect(const Rect *r) ||EraseRect(&box) ||DRAW background color/pattern(?)
+|-
+| void FillRect(const Rect *r, const Pattern *pat) ||FillRect(&segRect, NGetQDGlobalsGray()) ||DRAW
+|-
+| void PaintRoundRect(const Rect *r, short ovalWidth, short ovalHeight) ||PaintRoundRect(&leftEndRect, ovalWidth, ovalHeight) ||DRAW
+|-
+| void FillRoundRect(const Rect *r, short ovalWidth, short ovalHeight, const Pattern *pat) ||FillRoundRect(&segRect, rDiam, rDiam, NGetQDGlobalsGray()) ||DRAW
+|-
+| RgnHandle NewRgn(void) ||NewRgn() ||
+|-
+| void FillRgn(RgnHandle rgn, const Pattern *pat) ||FillRgn(doc->background,&paperBack) ||DRAW
+|-
+| void DrawPicture(PicHandle myPicture, const Rect *dstRect) ||DrawPicture(pictRsrc,&r) ||DRAW
+|-
+| Boolean PtInRect(Point pt, const Rect *r) ||PtInRect(dragPt, &sysObjRect) ||
+|-
+| ||||
+|-
+| void TextFont(short font) ||TextFont(csFont) ||
+|-
+| void TextFace(short face) ||TextFace(csFace) ||
+|-
+| void TextMode(short mode) ||TextMode(srcOr) ||
+|-
+| void TextSize(short size) ||TextSize(csSize) ||
+|-
+| void DrawChar(short ch) ||DrawChar(glyph) ||DRAW in current font, size, style, mode
+|-
+| void DrawString(ConstStr255Param s) ||DrawString(str) ||DRAW in current font, size, style, mode
+|-
+| void DrawText(const void *textBuf, short firstByte, short byteCount) ||DrawText(thisStr, 0, strlen(thisStr)) ||DRAW in current font, size, style, mode
+|-
+| short CharWidth(short ch) ||CharWidth(noteChar) ||
+|-
+| ||||
+|-
+| ?? ||DragGrayRgn ||??Can't find the prototype
 |-
 | 
 |-
