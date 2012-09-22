@@ -18,7 +18,7 @@ e.g., see calls to grafPort or Gworld functions in InitNightingale.c.
 |-
 | void HidePen(void) ||HidePen() ||
 |-
-| void ShowPen(void) ||?? ||
+| void ShowPen(void) ||ShowPen() ||
 |-
 | void GetPen(Point *pt) ||GetPen(&pt) ||
 |-
@@ -96,15 +96,15 @@ e.g., see calls to grafPort or Gworld functions in InitNightingale.c.
 |-
 | ||||
 |-
-| ?? ||DragGrayRgn ||??Can't find the prototype
+| ?? ||DragGrayRgn(sysRgn, dragPt, &limitR, &slopR, vAxisOnly, NULL) ||??Can't find the prototype
 |-
 | 
 |-
 | Notes:||||
 |-
-| 1. Only calls that say "DRAW" can immediately affect what's visible.||||
+| 1. Only calls that say "DRAW" can immediately affect what's visible. ||||
 |-
-| 2. Prototypes are from System 7.5 versions of Quickdraw.h and QuickdrawText.h (1995). NB: all are "extern pascal"!||||
+| 2. Prototypes are from System 7.5 versions of Quickdraw.h and QuickdrawText.h (1995). NB: all are prefixed with "extern pascal". ||||
 |-
-| 3. HiliteRect, GetPortTxFont, GetPortTxFace, GetPortTxSize are Ngale routines, NOT QuickDraw.||||
+| 3. HiliteRect, GetPortTxFont, GetPortTxFace, GetPortTxSize are Ngale routines, NOT QuickDraw. ||||
 |}
