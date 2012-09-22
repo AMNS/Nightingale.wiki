@@ -1,15 +1,8 @@
+This list is based only on inspection of files in CFilesBoth alphabetically through DrawObject; it's certainly incomplete -- 
+e.g., see calls to grafPort or Gworld functions in InitNightingale.c.
+
 {| {{table}}
-| align="center" style="background:#f0f0f0;"|'''QuickDraw APIs Nightingale code depends on - DAB, 20 Sept. 2012'''
 | align="center" style="background:#f0f0f0;"|''''''
-| align="center" style="background:#f0f0f0;"|''''''
-|-
-| 
-|-
-| This list is based only on inspection of files in CFilesBoth alphabetically through DrawObject; it's certainly incomplete -- ||||
-|-
-| e.g., see calls to grafPort or Gworld functions in InitNightingale.c. ||||
-|-
-| 
 |-
 | Prototype ||Sample call ||Comment
 |-
