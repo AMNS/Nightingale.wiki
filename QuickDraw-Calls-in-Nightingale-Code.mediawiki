@@ -1,10 +1,14 @@
-This list is based only on inspection of files in CFilesBoth alphabetically through DrawObject; it's certainly incomplete -- 
+This list is based only on inspection of files in CFilesBoth alphabetically through DrawUtils.c; it's certainly incomplete -- 
 e.g., see calls to grafPort or Gworld functions in InitNightingale.c.
 
 {| {{table}}
 | align="center" style="background:#f0f0f0;"|''''''
 |-
 | Prototype ||Sample call ||Comment
+|-
+| void SetPort(GrafPtr port) ||SetPort(fontPort) ||
+|-
+| void GetPort(GrafPtr *port) ||GetPort(&oldPort) ||
 |-
 | void SetOrigin(short h, short v) ||SetOrigin(doc->origin.h, doc->origin.v) ||
 |-
@@ -21,6 +25,10 @@ e.g., see calls to grafPort or Gworld functions in InitNightingale.c.
 | void ShowPen(void) ||ShowPen() ||
 |-
 | void GetPen(Point *pt) ||GetPen(&pt) ||
+|-
+| void GetPenState(PenState *pnState) ||GetPenState(&pnState) ||
+|-
+| void SetPenState(const PenState *pnState) ||SetPenState(&pnState) ||
 |-
 | void PenSize(short width, short height) ||PenSize(1, d2p(thick)) ||
 |-
@@ -70,7 +78,15 @@ e.g., see calls to grafPort or Gworld functions in InitNightingale.c.
 |-
 | RgnHandle NewRgn(void) ||NewRgn() ||
 |-
+| void DisposeRgn(RgnHandle rgn) ||DisposeRgn(rgn) ||
+|-
+| void RectRgn(RgnHandle rgn, const Rect *r) ||RectRgn(rectRgn,&bounds) ||
+|-
+| void SectRgn(RgnHandle srcRgnA, RgnHandle srcRgnB, RgnHandle dstRgn) ||SectRgn(rgn,rectRgn,dstRgn) ||
+|-
 | void FillRgn(RgnHandle rgn, const Pattern *pat) ||FillRgn(doc->background,&paperBack) ||DRAW
+|-
+| void CopyBits(const BitMap *srcBits, const BitMap *dstBits, const Rect *srcRect, const Rect *dstRect, short mode, RgnHandle maskRgn) ||CopyBits(fontPortBits, oldPortBits, &srcRect, &dstRect, srcOr, dstRgn) ||
 |-
 | void DrawPicture(PicHandle myPicture, const Rect *dstRect) ||DrawPicture(pictRsrc,&r) ||DRAW
 |-
@@ -94,9 +110,15 @@ e.g., see calls to grafPort or Gworld functions in InitNightingale.c.
 |-
 | short CharWidth(short ch) ||CharWidth(noteChar) ||
 |-
+| void GetFontInfo(FontInfo *info) ||GetFontInfo(&fInfo) ||
+|-
 | ||||
 |-
 | ?? ||DragGrayRgn(sysRgn, dragPt, &limitR, &slopR, vAxisOnly, NULL) ||??Can't find the prototype
+|-
+| ?? ||GetPortVisibleRegion(oldPort,rgn) ||
+|-
+| ?? ||GetRegionBounds(rgn,&bounds) ||
 |-
 | 
 |-
