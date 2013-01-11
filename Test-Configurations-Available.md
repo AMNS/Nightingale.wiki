@@ -2,7 +2,7 @@ This is a list of system configurations people have reasonable access to for tes
 
 
 Don Byrd:
-* Mac mini, 2.5 GHz Intel Core i5 CPU; running OS 10.8.2
+* Mac mini, 2.5 GHz Intel Core i5 CPU, external optical drive; running OS 10.8.2
 * MacBook, 2.4 GHz Intel Core 2 Duo, running OS 10.6.8; has Xcode 4.2 (and 3.2.x) installed
 * Dual 2GHz G5 running OS 10.5.8; has Xcode 2.5 installed
 I also have fair access to OS 10.5 and 10.6 MacBooks and to an Intel Mac mini (owned by family members). I have a USB/MIDI interface (that I've never used) and an Epson inkjet color printer/scanner.
