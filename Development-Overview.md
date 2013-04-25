@@ -34,10 +34,10 @@ Quartz 2D
 TO DO
 -----
 * This should be broken down into finer granularity/detail and github issues opened
-* Move away from MacOS 10.4 SDK / Carbon / Rosetta towards MacOS 10.8 / Cocoa 
-* Eliminate deprecation warnings.
-* Automated testing framework.
-* eliminate Resource (rsrc) files in favor of property list (PList, or other plain text file) and bitmap image files.
+* Strategy: add functionality to Geoff's Cocoa proof-of-concept (instead of the original "Move away from MacOS 10.4 SDK / Carbon / Rosetta towards MacOS 10.8 / Cocoa") 
+* Avoid deprecation warnings.
+* Build automated testing framework.
+* Use property list (PList, or other plain text file) and bitmap image files instead of resources (.rsrc).
 
 PUNT
 ----
