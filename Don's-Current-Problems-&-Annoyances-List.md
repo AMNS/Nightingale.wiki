@@ -1,25 +1,65 @@
 NGALE X CURRENT ANNOYANCES AND PROBLEMS (from user's view)
 
-NB: these are all as seen on Don's MacBook (OS 10.6.3 at the moment).
+NB: these are all as seen on Don's old G5 (OS 10.5.8) and old MacBook (OS 10.6.8).
 
-Relatively serious:
+RELATIVELY SERIOUS
 
-- When I open a file, it often forgets its MIDI playback setting, so when I try to play, it either gives the "unable to play score, because a MIDI device isn't selected" error message, or acts as if it's playing for a split second but plays nothing. Setting DLS_MIDI Controller for all parts fixes; but saving and re-opening the file after that changes nothing. This is a well-known, long-standing bug. I think it happens much more (or only?) with files created years ago, regardless of how much they've been edited recently.
+- In some very recent scores (as of February 2016) -- e.g., my InvisibleNotesBug.ngl and 3rdMovementFS_InvisibleNotesBug.ngl, and something of Glenn Gass' -- inserted notes on some systems aren't drawn at all, and nothing I've tried makes them reappear except adding barlines on those systems! The reason appears to be that Nightingale thinks those systems aren't on the screen.
 
-- Both Sonata and BlueNotz fail to display the "ff" dynamic on screen; change the font or double-click the "ff" and change to another dynamic => it appears. Exception: "ff" _is_ visible with Sonata in some very small displayed sizes, e.g., staff size 5 at magnification 38% & 50%. (Maybe with BlueNotz also but I'm not sure.) In every other respect including PostScript printing, "ff" behaves fine! It's no problem in Briard. All other dynamics display OK. David G. sez: "It works as it should in v.5.2.6, i.e. pre 5.3.x. I went as far  back in 5.3 as 5.3.0b4 of September 2008, and the bug was there."
+- Paste Merge sometimes fails to update the context of following measures, mostly for dynamics, leading to numerous Debug messages of the form
 
-- Respacing bug: in some situations, w/ long note on downbeat on one voice on a staff, adding note/rest to a 2nd voice on a staff leaves way too much space before it, as if the new note/rest follows the long note (I think). Cf. E.g., open respaceBug_5LTC.ng; in m. 2, insert note in voice 2 on bottom staff => adds lots of space before it. More info is in Don's NgaleDevelopmentLog.txt.
+	DCheckContext: dynamicType FOR STAFF 12 IN MEAS AT 413 INCONSISTENCY
 
-- (NB: an early OS X version had a _very_ similar problem!) Launch built Ngale on DAB's MacBook => computer seems to be hung for a very long time -- several minutes; then it gradually unfreezes until all is fine, taking a total of up to 10 min.! Is this due to launching Rosetta? That seems unlikely, since I literally haven't seen it in years. For info about  the earlier problem of this kind, see comment of Dec. 2007 in NgaleXUserProblems+Annoyances2008.txt, of July 2008 in Ngale_XcodeProblems.txt. More info is in Don's NgaleDevelopmentLog.txt.
+- Text strings need an optional right-end attachment point; if one has such an attachment point, an extender should go out to it. Not easy, though! Would be especially nice if handled across system breaks, but that'd be even less easy.
 
-Mostly just annoying:
+- Tempo marks don't always get make it into extracted parts. One situation is where they're attached to a note (necessarily in one part); another when attached to time sigs., which normally have subobjs in every part. From comment in ExtMapStaves(), it looks like we try to always put tempo marks into every part, but clearly we don't succeed.
 
-- Showing attaching point(s) of symbols isn't as good as it used to be. I'm pretty sure that formerly, double-click various symbols (at least dynamics, slurs, & GRString & GRlyric Graphics) & hold mouse button formerly => showed attachment point(s) (via vertical dotted lines, with call to HiliteAttPoints (or possibly HiliteInsertNode?)); anyway, I want it to! Currently, it does only for Graphics _after_ you release button on double-click, while the resulting dialog is on screen: that's OK -- and quite possibly what it's always done for Graphics. In fact, now that double-clicking dynamics brings up an edit dialog, it could do the same thing.
+- If a two-voice unison on a chromatic black-key note involves some combinations of durations, esp. if at least one is a whole note, both noteheads must be visible. That's a problem because then there are likely to be two accidentals much too close together... unless I cheat and omit the accidental from one, but in that case either the MIDI note no. will be inconsistent with the "logical" pitch, or the notes will play back as an augmented unison. The best simple solution is probably to be able to make the accidental invisible, probably via Get Info.
+
+- With two voices on a staff, Ngale computes space needed based on the merged voices even if one is so far above the other that they don't interact, resulting in it sometimes allocating way too much space for a Sync. Cf. violin concerto, II, 3VCBVariation, m. 9. An acceptable (to me!) solution: add a flag to the ANote struct that says "when respacing, ignore the chord this note belongs to"; add it to the note Get Info dialog.  Fix est. difficulty & impact: high & low (there's a byte available to put this flag in, and it's been initialized to 0 for many years).
+
+- (all) Both Sonata and BlueNotz on both my MacBook and G5 fail to display the "ff" dynamic on screen; change the font or double-click the "ff" and change to another dynamic => it appears. Exception: "ff" _is_ visible with Sonata in some very small displayed sizes, e.g., staff size 5 at magnification 38% & 50%. (Maybe with BlueNotz also but I'm not sure.) In every other respect including PostScript printing, "ff" behaves fine! It's no problem in Briard. All other dynamics display OK. David G. sez: "It works as it should in v.5.2.6, i.e. pre 5.3.x. I went as far  back in 5.3 as 5.3.0b4 of September 2008, and the bug was there." Cf. Don's NgaleDevelopmentLog.txt for more. If the complete source code for 5.2.6 and 5.3 exist and can be identified as such, this shouldn't be hard to fix! But, if the code exists, it doesn't seem possible to identify.  :-(
+
+- Ngale has no way to set staves to two different sizes, though I think (based on the days of NightStaffSizer, pre-OS X) it does a fair job of actually handling two different staff sizes. (Two sizes would be very helpful e.g. for the piano reduction and maybe also the full score of my concerto.)
+
+- There's no reasonable way to do tempo equations, e.g., "quarter note = quarter note". Need to extend the Tempo/Metronome dialog: smthg like add radio buttons for normal and "duration = duration", and if the latter is selected, show a popup for the right side similar or identical to that for the left side.
+
+
+MOSTLY JUST ANNOYING
+
+- Tremolo slashes are often too close to the closest note head (with three or more slashes), & sometimes too close to the end of the stem (when flags are present). Fix est. difficulty & impact: low-medium & low.
+
+- Space objects aren't very useful because they tend to add far more space than the width of the space object. This is probably because they're justification type J_IT; they should be J_IP. Fix est. difficulty & impact: low & low.
+
+- In tempo/metronome marks, there's usually not enough space between the tempo char. string and the note beginning the metronome mark. Fix est. difficulty & impact: very low & very low.
+
+- With reasonable spacing, only about 25 staves fit on a letter-size page even at staff size 8, so with a largish number -- e.g., 15 in my violin concerto -- you can get only one system on a page. I need a larger "paper" size, but trying to change to one seems to do absolutely nothing on my G5 running OS 10.5. On my old MacBook running 10.6.8, it works okay!?
+
+- (all) When I open a file, it often forgets its MIDI playback setting, so when I try to play, it either gives the "unable to play score, because a MIDI device isn't selected" error message, or acts as if it's playing for a split second but plays nothing. Setting DLS_MIDI Controller for all parts fixes; but saving and re-opening the file after that changes nothing. This is a well-known, long-standing bug. It happens much more (or only?) with files created years ago, regardless of how much they've been edited recently. Cf. Menu>EditPartMIDI().
+
++- Showing attaching point(s) of symbols isn't as good as it used to be. I'm pretty sure that formerly, double-click various symbols (at least dynamics, slurs, & GRString & GRLyric Graphics) & hold mouse button formerly => showed attachment point(s) (via vertical dotted lines, with call to UIFUtils.cp > HiliteAttPoints (or possibly HiliteInsertNode?)); anyway, I want it to! Currently, it does so only for Graphics and tempo marks, and only _after_ you release button on double-click, while the resulting dialog is on screen: that's OK -- and quite possibly what it's always done for Graphics. But it doesn't do it for dynamics and slurs at all. In fact, now that double-clicking dynamics brings up an edit dialog, it could behave the same as for Graphics and tempi.
+
+- (a) Copying & pasting chords containing unisons should preserve the "other stem side" flags, and (b) inserting a note that creates a unison should set its
+other stem side flag. Fix est. impact: very low.
 
 - High-quality (PostScript) printing is STILL very clumsy. In about July '08, someone suggested a simple improvement, I forget what; David objected on some grounds I thought were very weak, I forget what :-) .
 
-- The default window size is ridiculously narrow on my 20-in. monitor.
+- On my G5 & MacBook, the palette is sometimes positioned so its top is _under_ the menu bar, and I can't move it since the drag region is entirely under the menu bar! I think opening a file (even a New one) _usually_ fixes, so may not be serious. 
 
-- The palette is sometimes positioned so its top is _under_ the menu bar, and I can't move it since the drag region is entirely under the menu bar! I think opening a file (even a New one) _usually_ fixes, so may not be serious. 
+- From Nov. 2007: "On my G4 & laptop, _very_ often has the wrong cursor, esp. wait cursor when it should be a symbol, or a symbol when it should be the selection arrow." As of April 2012, this is still a problem in all recent versions of Ngale with both of my computers -- isn't it?
 
++- Some of the default CNFG & other settings are silly, or at least suboptimal. E.g.:
 
+	- In tempo/metronome marks, there's usually not enough space between the tempo char. string and the note beginning the metronome mark. Default for extra space is currently 0; should be around 3 (in eighth-spaces).
+	- All the memory settings are ridiculously low -- though I'm not sure any of them are meaningful on any system Ngale 5.x runs on (Mac OS 10.0 thru 10.6).
+	- "Additional top margin on 1st page" (0) should probably be nonzero: at least 18 pts, say.
+	- "Min. space between lyrics" (6) is probably too large; cf. LyricConstrainedSpacing.ngl .
+	+ "Default staff rastral size" (1) should probably be 5; certainly not 1.
+	+ "Screen layout..." should be horiz., not vertical.
+	+ Some MIDI Modifier values are questionable. E.g., 90 for > vel. offset is ridiculously high!; it should probably be 50 or so.
+
+- When I Save (not Save as) a file, occasionally says "Can't write blah blah: file is already open".
+
+- (all) Message (STR 271 = PRINTERRS_STRS, #2) "Some line(s) are so thin that they may not reproduce well" could/should be much more specific; probably should change to "Some line(s) are thinner than 0.xxx in. and may not reproduce well."; preferably also say how to thicken 'em. Affects CarbonPrinting: NDoPostScript(); PS_Stdio. Fix est. impact: very low.
+
+- Some source files, e.g., Error.cp, contain non-ASCII chars.; these mostly date back to when everything was encoded in Macintosh Roman, and converting them to the current (mostly UTF-8, some Latin-1) is likely to have garbled them, causing bugs.
