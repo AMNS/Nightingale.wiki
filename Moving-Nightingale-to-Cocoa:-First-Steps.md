@@ -1,5 +1,5 @@
 What Geoff tried to demonstrate with this demonstration-of-concept
-(https://github.com/1000milestare/NightingaleCocoa):
+(https://github.com/1000milestare/Ovenbyrd):
 
 1) draw something with Quartz 2D.
 
