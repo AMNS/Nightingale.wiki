@@ -1,15 +1,14 @@
 NGALE X CURRENT ANNOYANCES AND PROBLEMS (from user's view)
 Don Byrd, rev. early June 2013 - early May 2016
 
-Note: This list is obsolete; it's replaced by GitHub issues. However, I'm pretty sure it contains information on some problems that doesn't appear anywhere else, so it's worth keeping around for the time being.
+Note: This list is obsolete; it's replaced by GitHub Issues. However, I'm pretty sure it contains information on some problems that doesn't appear anywhere else, so it's worth keeping around for the time being. It'd be much more helpful if it referenced Issues by number!; put adding those on a To Do list :-| .
 
 Ngale versions:
 * "NDAB" = "NightingaleDAB", a version I compiled in Nov. 2009; I think it's the 5.3.0b5 source code -- at least that's what the About box says.
 * v. "" (i.e., no visible chars. in the version shown in the About box) = a version I compiled from the GitHub codebase in summer(?) 2012.
 * G5B = version I compiled & built with Xcode on my G5.
  
-My MacBook is running OS 10.6.x, my G5 10.5.x.
-
+NB: these are all as seen on Don's old G5 (OS 10.5.8) and old MacBook (OS 10.6.8).
 
 RELATIVELY SERIOUS
 
