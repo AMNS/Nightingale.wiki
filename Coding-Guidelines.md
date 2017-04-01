@@ -11,7 +11,7 @@ Naming and spelling conventions
 --------------
 * Names in General
 
-  In order to minimize typing errors, statements that need line breaks, etc., use the shortest name that’s clear. Of course, it's not always easy to decide  what's clear; when in doubt, it's probably better to err on the side of clarity (=length). Here are are some examples:
+  In order to minimize typing errors, statements that need line breaks, etc., use the shortest name that’s clear. Of course, it's not always easy to decide  what's clear; when in doubt, it's probably better to err on the side of clarity (=length). Here are some examples:
   * Use InitXXX, not InitializeXXX: it's very obvious what "Init" means, and it saves a lot of characters (six, to be exact). Also, use “Min” and “Max”, not “Minimum” and “Maximum”: the case is slightly weaker because they don’t save as many characters, but it’s still hard to imagine anyone failing to know what they stand for.
 
   On the other hand:
@@ -24,10 +24,10 @@ Naming and spelling conventions
 * CONSTANT_NAMES
 	* Constants should be in all capitals, e.g., MAXBLOCKS. Feel free to use embedded underlines for clarity.  For resources, follow the name with the resource type, e.g., MAXNOTES_ALRT; if the resource type uses characters that aren't legal in names, come as close as you can, e.g., end with _STRS for type “STR#”. Otherwise, wherever appropriate, precede the name with a standard class abbreviation, for example VM_ and EM_ for View Menu and Edit Menu constants.
 
-		* NAME_DLOG signifies a dialog ID
-		* NAME_ALRT signifies an alert ID
-		* XM_NAME signifies an item in a menu that starts with the letter X
-		* I_NAME signifies a DITL item ID
+		* NAME_DLOG signifies a dialog ID.
+		* NAME_ALRT signifies an alert ID.
+		* XM_NAME signifies an item in a menu that starts with the letter "X".
+		* I_NAME signifies a DITL item ID.
 * variableNames
 	* Follow the Mac "camelCase" standard. All variable names begin with a lowercase letter.  If it's made up of several words (like ‘note’ and ‘count’), capitalize the first letter of each word other than the first (as in ‘noteCount’ or ‘doneFlag’).
 	* Avoid underlines: the camelCase convention achieves the same thing in fewer characters.
