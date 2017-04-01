@@ -51,8 +51,8 @@ Use of whitespace
 
 Tabs, fonts, indenting, etc.
 --------------
-* Set tabs 3 columns apart, not the usual 4! This saves screen width with little or no loss of readability.
-* “{” does NOT go on a separate line.
+* Set tabs the standard 4 columns apart. (We used to use 3, to save screen width, but that's much less important than it was 20 years ago, and the value of 4 keeps creeping in anyway.)
+* “{” does _not_ go on a separate line.
 * “}” always goes on a separate line. Indent it the same as the statement whose range it terminates, i.e., one tab to the left of lines within it.
 * Statements within a block go on separate lines unless they’re very short and closely related.
 * Use a small but readable monospaced font, and one in which digit 1 and lower-case-ell are different; likewise digit 0 and letter oh.
