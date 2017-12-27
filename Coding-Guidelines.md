@@ -1,6 +1,6 @@
 Nightingale Coding Conventions
 =================================
-This document is by Don Byrd; revised 1 April 2017. NB: I wrote this document in the 1990's, if not earlier. I've tried to update everything properly, but if anything seems absurdly out-of-date, it might really be.
+This document is by Don Byrd; revised late December 2017. It can also be found with slightly different formatting as Nightingale Technical Note #2. NB: I wrote this document many years ago: in the 1990's, if not earlier. I've tried to update everything properly, but if anything seems absurdly out-of-date, it might really be.
 	
 In General
 --------------
@@ -81,6 +81,7 @@ Portability
 * Library Functions: The  ANSI/ISO C library functions are extensive and powerful; use them whenever possible. But one thing to be careful of: according to  ANSI/ISO, the formatted input functions (the scanf family) and the string-to-number conversion functions (atof, atoi, and atol) have “undefined behavior” in some cases, for example, if the string doesn’t represent a legal number. In  ANSI/ISO-speak, “undefined behavior” means “can do anything including crash”! The only solution is to avoid using these functions. Instead of atof, atoi, and atol, use strtod, strtol, and strtol, respectively. The scanf family is harder to avoid; comments, anyone?
 * The best reference I know of for the C language is Harbison and Steele’s C: A Reference Manual (Prentice Hall). I have the 5th edition, which seems fine, though it's probably not the latest.
 * As much as possible, avoid characters outside of ASCII, i.e., 0x80 and above. Windows character sets are completely incompatible with Mac ones, except for the ASCII subset. Specifically, in English-speaking locales and Western Europe, Windows uses Windows Latin 1, a.k.a. “ANSI”: that character set is totally different from Macintosh Roman. (However, it’s quite similar to -- essentially, a superset of -- the ISO 8859-1 character set that UNIX uses and that Unicode includes.) Nightingale source code files are now encoded in UTF-8, with UNIX line breaks.
+* Don't write different versions of functions distinguishable only by the calling sequence! This is perfectly good C++, but it isn't valid C99.
 
 Miscellany
 --------------
